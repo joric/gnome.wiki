@@ -16,16 +16,6 @@ Model | Sources | Reference Images | Textures
 [gnomedog.blend][gnomedog_blend] by [Joric][joric]| Based on the reference image by [Polter][polter] ([source][gnomedog_ref]) modelling and texture mapping by [Joric][joric] | ![][gnomedog_i1] ![][gnomedog_i2] | ![][gnomedog_i1]
 [swiborg.blend][swiborg_blend] by [Joric][joric] | Based on the reference image and original texture by [Zudl][zudl] ([source][swiborg_ref]) modelling and texture mapping (default sphere and default spherical mapping) by [Joric][joric] | ![][swiborg_i1] | ![][swiborg_t1]
 
-
-## TODO
-
-Gnome VR
-
-## References
-
-* http://www.gamedev.ru/art/forum/?id=5592
-* https://github.com/joric/io_scene_b3d
-
 [asci]: https://gamedev.ru/users/?id=11394
 [polter]: https://gamedev.ru/users/?id=22663
 [dart_vader]: https://gamedev.ru/users/?id=19207
