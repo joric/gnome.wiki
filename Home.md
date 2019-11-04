@@ -1,4 +1,4 @@
-Welcome to the gnome wiki! See [[history]] article (rus) for the brief timeline.
+Welcome to the gnome wiki! See [[history]] article for the brief timeline.
 
 ## Models
 
