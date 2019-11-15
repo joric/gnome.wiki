@@ -1,11 +1,11 @@
 ## Оригинальная модель
 
-* Тред на форуме был создан 31 октября 2004 года: https://gamedev.ru/art/forum/?id=5592#m0
-* Оригинальный Гном был замоделен в 3d Canvas: https://gamedev.ru/art/forum/?id=5592&page=3#m31
-* Модель была выложена на форум самим Asci: https://gamedev.ru/art/forum/?id=5592&page=34#m502
-* Оригинальная текстура канула в лету: https://gamedev.ru/art/forum/?id=5592&page=35#m512
-* Оригинальная модель утеряна, лежала тут: https://gamedev.ru/art/forum/?id=5592&page=34#m498
-* Для сцены "место, где Он живёт" использовались текстуры из BodyPaint 3D (S019_c.jpg и Dirtg02c.jpg)
+* Тред был создан 31 октября 2004 года: https://gamedev.ru/art/forum/?id=5592#m0
+* Гном был замоделен в 3d Canvas: https://gamedev.ru/art/forum/?id=5592&page=3#m31
+* Модель была выложена на форум Asci: https://gamedev.ru/art/forum/?id=5592&page=34#m502
+* Оригинальная текстура утеряна: https://gamedev.ru/art/forum/?id=5592&page=35#m512
+* Оригинальная модель утеряна: https://gamedev.ru/art/forum/?id=5592&page=34#m498
+* Для "места, где Он живёт" использовались S019_c.jpg и Dirtg02c.jpg из bodypaint3d
 
 ## Реставрации:
 
