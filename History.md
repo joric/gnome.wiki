@@ -2,9 +2,9 @@
 
 * Тред был создан 31 октября 2004 года: https://gamedev.ru/art/forum/?id=5592#m0
 * Гном был замоделен в 3d Canvas: https://gamedev.ru/art/forum/?id=5592&page=3#m31
-* Модель была выложена на форум: https://gamedev.ru/art/forum/?id=5592&page=34#m502
+* Модель Ascii выложена на форум: https://gamedev.ru/art/forum/?id=5592&page=34#m502
+* Модель Ascii утеряна: https://gamedev.ru/art/forum/?id=5592&page=34#m498
 * Оригинальная текстура утеряна: https://gamedev.ru/art/forum/?id=5592&page=35#m512
-* Оригинальная модель утеряна: https://gamedev.ru/art/forum/?id=5592&page=34#m498
 * Для "места, где Он живёт" использовались S019_c.jpg и Dirtg02c.jpg из bodypaint3d
 
 ## Реставрации:
@@ -16,9 +16,9 @@
 
 ### Dam0b
 
-* Первая (15 июня 2005) модель от Dam0b: https://gamedev.ru/art/forum/?id=5592&page=35#m517
-* Геометрия взята от оригинальной модели: https://gamedev.ru/art/forum/?id=5592&page=35#m514
-* Модель совпадает со скриншотом от Dam0b: https://gamedev.ru/files/images/primerniy_gnom.jpg
+* Модель от Dam0b (15 июня 2005): https://gamedev.ru/art/forum/?id=5592&page=35#m517
+* Геометрия взята от Ascii: https://gamedev.ru/art/forum/?id=5592&page=35#m514
+* Совпадает со скриншотом от Dam0b: https://gamedev.ru/files/images/primerniy_gnom.jpg
 * Сохранена тут (модель gnome1.max): https://joric.github.io/gnome/archive/gnome_max.zip
 * Гном в этой модели вывернут наизнанку, многослойный и содержит дубликаты вершин
 * Распространённые модели в .3ds и .obj сделаны из неё, но в них убиты квады и Sharp Edges
@@ -29,6 +29,6 @@
 
 ### IrDis
 
-* Первая модель с ригом на основе Dam0b: http://www.gamedev.ru/art/forum/?id=5592&page=516#m7736
+* Риг на основе Dam0b: http://www.gamedev.ru/art/forum/?id=5592&page=516#m7736
 * Упоминание IrDis тут: https://web.archive.org/web/20090107013542/http://shtirlic.com/wiki/gnome
 * Сохранена тут (модель gnomskintex.maх): https://joric.github.io/gnome/archive/gnom.zip
