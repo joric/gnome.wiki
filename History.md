@@ -21,9 +21,9 @@
 * Совпадает со скриншотом от Dam0b: https://gamedev.ru/files/images/primerniy_gnom.jpg
 * Сохранена тут (модель gnome1.max): https://joric.github.io/gnome/archive/gnome_max.zip
 * Гном в этой модели вывернут наизнанку, многослойный и содержит дубликаты вершин
-* Была сохранена в .3ds и .obj но в них убиты квады и Sharp Edges
 * Для экспорта из 3dsMax достаточно сделать Reset XForm и Flip Normals
-* После импорта в Blender можно привязать к гному бутылку и сделать Remove Doubles.
+* После импорта в Blender можно привязать к гному бутылку и сделать Remove Doubles
+* Была сохранена в .3ds и .obj но в них убиты квады и Sharp Edges
 * Гном в этой модели повёрнут лицом направо, размах рук Гнома - 17.4 см, рост - 13.8 см.
 
 
