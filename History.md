@@ -16,19 +16,19 @@
 
 ### Dam0b
 
-* Первая сохранившаяся (15 июня 2005) модель от Dam0b: https://gamedev.ru/art/forum/?id=5592&page=35#m517
-* Геометрия взята от оригинальной модели Asci: https://gamedev.ru/art/forum/?id=5592&page=35#m514
-* Модель полностью совпадает со скриншотом от Dam0b: https://gamedev.ru/files/images/primerniy_gnom.jpg
+* Первая (15 июня 2005) модель от Dam0b: https://gamedev.ru/art/forum/?id=5592&page=35#m517
+* Геометрия взята от оригинальной модели: https://gamedev.ru/art/forum/?id=5592&page=35#m514
+* Модель совпадает со скриншотом от Dam0b: https://gamedev.ru/files/images/primerniy_gnom.jpg
 * Сохранена тут (модель gnome1.max): https://joric.github.io/gnome/archive/gnome_max.zip
-* Гном в этой модели вывернут наизнанку, содержит дубликаты вершин и многослойный, как торт (или как лук).
-* Для экспорта FBX из 3ds Max достаточно сделать Reset XForm и Flip Normals, уже потом исправить геометрию.
-* После импорта FBX в Blender достаточно привязать к гному бутылку и сделать Remove Doubles для вершин.
-* Распространённые модели в .3ds и .obj также экспортировалась из неё, но в них убиты квады и Sharp Edges.
+* Гном в этой модели вывернут наизнанку, многослойный и содержит дубликаты вершин
+* Распространённые модели в .3ds и .obj сделаны из неё, но в них убиты квады и Sharp Edges
+* Для экспорта FBX из 3dsMax можно сделать Reset XForm и Flip Normals и исправить геометрию.
+* После импорта в Blender можно привязать к гному бутылку и сделать Remove Doubles.
 * Гном в этой модели повёрнут лицом направо, размах рук Гнома - 17.4 см, рост - 13.8 см.
 
 
 ### IrDis
 
-* Первая модель с ригом на основе модели от Dam0b: http://www.gamedev.ru/art/forum/?id=5592&page=516#m7736
+* Первая модель с ригом на основе Dam0b: http://www.gamedev.ru/art/forum/?id=5592&page=516#m7736
 * Упоминание IrDis тут: https://web.archive.org/web/20090107013542/http://shtirlic.com/wiki/gnome
 * Сохранена тут (модель gnomskintex.maх): https://joric.github.io/gnome/archive/gnom.zip
