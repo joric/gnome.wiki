@@ -67,3 +67,6 @@ Model | Sources | Reference Images | Textures
 [swiborg_i1]: https://joric.github.io/gnome/src/Assets/models/swiborg/textures/Sharnf8.jpg
 [swiborg_t1]: https://joric.github.io/gnome/src/Assets/models/swiborg/textures/swiborg.jpg
 
+## References
+
+* https://gamedev.ru/art/forum/?id=5592
