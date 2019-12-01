@@ -5,7 +5,7 @@
 * Модель Ascii выложена на форум: https://gamedev.ru/art/forum/?id=5592&page=34#m502
 * Модель Ascii утеряна: https://gamedev.ru/art/forum/?id=5592&page=34#m498
 * Оригинальная текстура утеряна: https://gamedev.ru/art/forum/?id=5592&page=35#m512
-* Для "места, где Он живёт" использовались S019_c.jpg и Dirtg02c.jpg из bodypaint3d
+* Для "места, где Он живёт" использовались [S019_c.jpg](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/S019_c.jpg) и [Dirtg02c.jpg](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/Dirtg02c.jpg) из bodypaint3d
 
 ## Реставрации:
 
