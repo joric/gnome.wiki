@@ -1,8 +1,8 @@
-Welcome to the gnome wiki! See [[history]] article for the brief timeline.
+Welcome to the gnome wiki! See [[history]] article for the timeline.
 
 ## Models
 
-Example levels were taken from the [GnomE](http://www.gamedev.ru/projects/forum/?id=93344) game and converted with my [io_scene_b3d](https://github.com/joric/io_scene_b3d).
+Maps were taken from the [GnomE](http://www.gamedev.ru/projects/forum/?id=93344) game and converted with my [io_scene_b3d](https://github.com/joric/io_scene_b3d).
 
 Some models here made by me from reference images (since 2008) and placed in the public domain.
 
