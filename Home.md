@@ -29,7 +29,7 @@ Model | Sources | Reference Images | Textures
 [gnome_thread]: http://www.gamedev.ru/art/forum/?id=5592
 [gnome_max]: https://joric.github.io/gnome/archive/gnome_max.zip
 [gnome_rig]: https://joric.github.io/gnome/archive/gnom.zip
-[gnome_blend]: https://joric.github.io/gnome/src/Assets/models/gnome/gnome.blend?1
+[gnome_blend]: https://joric.github.io/gnome/src/Assets/models/gnome/gnome.blend
 [gnome_asci_model_ref]: http://www.gamedev.ru/art/forum/?id=5592&page=34#m502
 [gnome_asci_canvas_ref]: https://gamedev.ru/art/forum/?id=5592&page=3#m31
 [gnome_asci_lost_ref]: https://gamedev.ru/art/forum/?id=5592&page=35#m512
