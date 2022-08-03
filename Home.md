@@ -15,6 +15,7 @@ Model | Sources | Reference Images | Textures
 [gnomecar.blend][gnomecar_blend] by [Joric][joric]| Based on the reference image by [Dart_Vader][dart_vader] ([source][gnomecar_ref]) modelling and texture mapping by [Joric][joric] | ![][gnomecar_i1] | ![][gnomecar_t1] ![][gnomecar_t2]
 [gnomedog.blend][gnomedog_blend] by [Joric][joric]| Based on the reference image by [Polter][polter] ([source][gnomedog_ref]) modelling and texture mapping by [Joric][joric] | ![][gnomedog_i1] ![][gnomedog_i2] | ![][gnomedog_i1]
 [swiborg.blend][swiborg_blend] by [Joric][joric] | Based on the reference image and original texture by [Zudl][zudl] ([source][swiborg_ref]) modelling and texture mapping (default sphere and default spherical mapping) by [Joric][joric] | ![][swiborg_i1] | ![][swiborg_t1]
+[virtalyot][virtalyot_blend] by [INQ][inq] | Virtalyot by [INQ][inq], made as a test task, shows some gnome-like qualities. All sources are lost, unfortunately. | ![][virtalyot_i1] |
 
 [asci]: https://gamedev.ru/users/?id=11394
 [polter]: https://gamedev.ru/users/?id=22663
@@ -25,6 +26,7 @@ Model | Sources | Reference Images | Textures
 [zudl]: https://gamedev.ru/users/?id=29656
 [irdis]: https://gamedev.ru/users/?id=31379
 [irdis_ref]: http://shtirlic.com/wiki/gnome
+[inq]: https://gamedev.ru/users/?id=6
 
 [gnome_thread]: http://www.gamedev.ru/art/forum/?id=5592
 [gnome_max]: https://joric.github.io/gnome/archive/gnome_max.zip
@@ -66,6 +68,10 @@ Model | Sources | Reference Images | Textures
 [swiborg_ref]: http://www.gamedev.ru/flame/forum/?id=66447
 [swiborg_i1]: https://joric.github.io/gnome/src/Assets/models/swiborg/textures/Sharnf8.jpg
 [swiborg_t1]: https://joric.github.io/gnome/src/Assets/models/swiborg/textures/swiborg.jpg
+
+[virtalyot_blend]: https://joric.github.io/gnome/archive/virtalyot.zip
+[virtalyot_i1]: https://user-images.githubusercontent.com/852547/182543928-65e2099c-65eb-4243-b3bb-a7507b460f3f.jpg
+
 
 ## References
 
