@@ -15,7 +15,7 @@ Model | Sources | Reference Images | Textures
 [gnomecar.blend][gnomecar_blend] by [Joric][joric]| Based on the reference image by [Dart_Vader][dart_vader] ([source][gnomecar_ref]) modelling and texture mapping by [Joric][joric] | ![][gnomecar_i1] | ![][gnomecar_t1] ![][gnomecar_t2]
 [gnomedog.blend][gnomedog_blend] by [Joric][joric]| Based on the reference image by [Polter][polter] ([source][gnomedog_ref]) modelling and texture mapping by [Joric][joric] | ![][gnomedog_i1] ![][gnomedog_i2] | ![][gnomedog_i1]
 [swiborg.blend][swiborg_blend] by [Joric][joric] | Based on the reference image and original texture by [Zudl][zudl] ([source][swiborg_ref]) modelling and texture mapping (default sphere and default spherical mapping) by [Joric][joric] | ![][swiborg_i1] | ![][swiborg_t1]
-[virtalyot][virtalyot_blend] by [INQ][inq] | Virtalyot by [INQ][inq], made as a test task, shows some gnome-like qualities. All sources are lost, unfortunately. | ![][virtalyot_i1] |
+[virtalyot][virtalyot_blend] by [INQ][inq] | Virtalyot by [INQ][inq], made as a test task, shows some gnome-like qualities. All original sources are lost, unfortunately. | ![][virtalyot_i1] |
 
 [asci]: https://gamedev.ru/users/?id=11394
 [polter]: https://gamedev.ru/users/?id=22663
