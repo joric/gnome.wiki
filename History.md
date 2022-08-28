@@ -32,3 +32,7 @@
 * Риг на основе Dam0b: http://www.gamedev.ru/art/forum/?id=5592&page=516#m7736
 * Упоминание: https://web.archive.org/web/20090107013542/http://shtirlic.com/wiki/gnome
 * Сохранена тут (модель gnomskintex.maх): https://joric.github.io/gnome/archive/gnom.zip
+
+## Другие модели
+
+См. https://github.com/joric/gnome/wiki
