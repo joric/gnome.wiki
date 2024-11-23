@@ -14,6 +14,7 @@ Current Blender is now 4.2 LTS (as of 2024-09-16). To add console on startup use
 * You can also untick Unreal Editor Settings, "Use Less CPU when in Background" so Unreal updates in background.
 * In Blender, go to Pipeline - Export - "Push Assets" (formerly "Send to Unreal"), objects appear in Unreal/untitled_category.
 * https://forums.unrealengine.com/t/skeleton-does-not-exist-in-the-project-blender-send-to-unreal-plugin-error/739412/2
+* When exporting multiple animations, add them all to the Nonlinear Animation pane or else you get only one animation.
 
 EDIT: had that issue in a new project AGAIN. after enabling remote execution it didn't work.
 Multicast Bind Address in unreal was 127.0.0.1. switched to 0.0.0.0 and it started working.
