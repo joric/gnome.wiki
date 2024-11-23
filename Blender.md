@@ -17,11 +17,25 @@ How to use:
 * In Blender, go to Pipeline - Export - "Push Assets" (formerly "Send to Unreal"), objects appear in Unreal/untitled_category.
 * When exporting multiple animations, add them all to the Nonlinear Animation pane or else you get only one animation.
 
-Issues:
+#### Plugin Settings
+
+In the Pipeline - Export - Settings Dialog:
+
+* Paths - /Game/ImportedAssets/AssetName (leave "Game" as is, it substitutes "ProjectName/Content" folder for RPC)
+* Export - Extensions - Automatically add affixes on export [x] Remove affixes after export [x] Combine assets [Child meshes]
+* Move all geometry under Export folder, unchild meshes you want to be individual
+* Press Ctrl + Shift + P to push assets
+
+#### Plugin Issues
 
 * https://forums.unrealengine.com/t/skeleton-does-not-exist-in-the-project-blender-send-to-unreal-plugin-error/739412/2
 * If remote execution doesn't try setting Multicast Bind Address in Unreal to 0.0.0.0 and back to 127.0.0.1.
 * Different scale for skeletal meshes (armatures) and static meshes (see [#100](https://github.com/poly-hammer/BlenderTools/issues/100)).
+* Note the plugin fucks up numbered entities so remove all .001 from names. Or maybe do not use "remove affixes after export".
+  See issue here https://github.com/EpicGamesExt/BlenderTools/issues/665
+* When you combine assets you may want to move objects under a new parent preserving origins.
+  Use "clear parent and keep transformations" (Alt+P).
+* Looks like plugin doesn't understand shit about Multiply material nodes, so keep it simple in Blender. It also doesn't understand alpha.
 
 #### Paste To UE
 
@@ -35,23 +49,6 @@ Issues:
 * Add "Empty", Ctlr+P parent to it (last clicked item is Parent), set scale, Alt+P unparent, F3 - Apply All Transforms.
 * Separating/centering objects: join meshes, set origin (N - Tool - Origin Only), separate - by material, Apply All Transforms.
   Note it copies materials, need to reassing, clean it up (e.g. using View as Blender File in outliner).
-
-#### Settings
-
-In the Pipeline - Export - Settings Dialog:
-
-* Paths - /Game/ImportedAssets/AssetName (leave "Game" as is, it substitutes "ProjectName/Content" folder for RPC)
-* Export - Extensions - Automatically add affixes on export [x] Remove affixes after export [x] Combine assets [Child meshes]
-* Move all geometry under Export folder, unchild meshes you want to be individual
-* Press Ctrl + Shift + P to push assets
-
-#### Issues with plugin
-
-* Note the plugin fucks up numbered entities so remove all .001 from names. Or maybe do not use "remove affixes after export".
-  See issue here https://github.com/EpicGamesExt/BlenderTools/issues/665
-* When you combine assets you may want to move objects under a new parent preserving origins.
-  Use "clear parent and keep transformations" (Alt+P).
-* Looks like plugin doesn't understand shit about Multiply material nodes, so keep it simple in Blender. It also doesn't understand alpha.
 
 #### Blender Settings
 
