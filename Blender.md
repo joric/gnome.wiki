@@ -6,10 +6,6 @@ Current Blender is now 4.2 LTS (as of 2024-09-16). To add console on startup use
 
 #### BlenderTools
 
-**Upd.** 2024-09-16 it seems like blender tools are migrating to https://github.com/poly-hammer/BlenderTools
-
-See https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160
-
 * Download and install "Send To Unreal" blender plugin https://www.unrealengine.com/en-US/ue-on-github
 * Latest release is here: https://github.com/EpicGamesExt/BlenderTools/releases/latest
 * At the moment, latest release they support is Blender 3.6 LTS, next LTS is likely blender 4.2, 16-th July 2024.
@@ -24,6 +20,10 @@ Multicast Bind Address in unreal was 127.0.0.1. switched to 0.0.0.0 and it start
 switched back to 127.0.0.1 and it kept working. seems to be an initialization issue? (Windows)
 
 Does not reuse materials if there are different folders.
+
+**Upd.** 2024-09-16 it seems like blender tools are migrating to https://github.com/poly-hammer/BlenderTools
+
+See https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160
 
 #### Paste To UE
 
