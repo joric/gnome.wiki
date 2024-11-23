@@ -92,6 +92,7 @@ key | function
 
 ### Modelling from pictures
 
+* Perspective Plotter plugin is useful, see https://blendermarket.com/products/perspective-plotter (google for free).
 * Create a cube, add mirror modifier
 * Add a Camera, Add - Image, parent image to Camera, check "Only Axis Aligned".
 * Press 0 for camera view, 1 for front view, 7 for size view.
