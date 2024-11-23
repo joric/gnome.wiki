@@ -6,26 +6,22 @@ Current Blender is now 4.2 LTS (as of 2024-09-16). To add console on startup use
 
 #### BlenderTools
 
-* Download and install "Send To Unreal" blender plugin https://www.unrealengine.com/en-US/ue-on-github
-* Latest release is here: https://github.com/EpicGamesExt/BlenderTools/releases/latest
-* At the moment, latest release they support is Blender 3.6 LTS, next LTS is likely blender 4.2, 16-th July 2024.
+* Official send2ue plugin (up to Blender 3.6): https://github.com/EpicGamesExt/BlenderTools/releases/latest
+* Fork by JoshQuake (up to Blender 4.2 LTS): https://github.com/poly-hammer/BlenderTools (see [#737](https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160)
+
+How to use:
+
 * Enable "Python" and "Scripting Utilities" plugins in Unreal, and restart https://youtu.be/apa9EXI2KZA?t=50
 * In Unreal Project Settings search and enable "Python Remote Execution". Now "Send To Unreal" will work with editor.
 * You can also untick Unreal Editor Settings, "Use Less CPU when in Background" so Unreal updates in background.
 * In Blender, go to Pipeline - Export - "Push Assets" (formerly "Send to Unreal"), objects appear in Unreal/untitled_category.
 * When exporting multiple animations, add them all to the Nonlinear Animation pane or else you get only one animation.
 
-EDIT: had that issue in a new project AGAIN. after enabling remote execution it didn't work.
-Multicast Bind Address in unreal was 127.0.0.1. switched to 0.0.0.0 and it started working.
-switched back to 127.0.0.1 and it kept working. seems to be an initialization issue? (Windows)
-
-Does not reuse materials if there are different folders.
-
 Issues:
 
 * https://forums.unrealengine.com/t/skeleton-does-not-exist-in-the-project-blender-send-to-unreal-plugin-error/739412/2
-
-**Upd.** 2024-09-16 it seems like blender tools are migrating to https://github.com/poly-hammer/BlenderTools (see [#737](https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160)).
+* If remote execution doesn't try setting Multicast Bind Address in Unreal to 0.0.0.0 and back to 127.0.0.1.
+* Different scale for skeletal meshes (armatures) and static meshes (see [#100](https://github.com/poly-hammer/BlenderTools/issues/100)).
 
 #### Paste To UE
 
