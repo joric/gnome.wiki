@@ -65,11 +65,11 @@
 * You also can bind attack to a trigger variable, as shown here:
 * Lock character rotation while aiming: just set Use Controller Rotation Yaw to true.
 
-![](ue5_attack.jpg)
+![ue5_attack](https://github.com/user-attachments/assets/485695b9-53f5-4bf0-912f-015f93433965)
 
 * Add mesh switch, camera speed and movement speed with blueprints (BP_ThirdPersonCharacter - EventGraph - Character Movement - Set Max Walk Speed):
 
-![](ue5_camera_speed.png)
+![ue5_camera_speed](https://github.com/user-attachments/assets/4d37c15f-aad6-4373-bb32-b384504a28cc)
 
 ### Adding new skeleton
 
