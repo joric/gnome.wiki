@@ -7,6 +7,7 @@ Current Blender is now 4.2 LTS (as of 2024-09-16). To add console on startup use
 #### BlenderTools
 
 **Upd.** 2024-09-16 it seems like blender tools are migrating to https://github.com/poly-hammer/BlenderTools
+
 See https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160
 
 * Download and install "Send To Unreal" blender plugin https://www.unrealengine.com/en-US/ue-on-github
