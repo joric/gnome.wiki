@@ -7,7 +7,7 @@ Current Blender is now 4.2 LTS (as of 2024-09-16). To add console on startup use
 #### BlenderTools
 
 * Official send2ue plugin (up to Blender 3.6): https://github.com/EpicGamesExt/BlenderTools/releases/latest
-* Fork by JoshQuake (up to Blender 4.2 LTS): https://github.com/poly-hammer/BlenderTools (see [#737](https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160)
+* Fork by JoshQuake (up to Blender 4.2 LTS): https://github.com/poly-hammer/BlenderTools (see [#737](https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160)).
 
 How to use:
 
