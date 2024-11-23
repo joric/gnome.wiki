@@ -4,16 +4,6 @@ Current Blender is now 4.2 LTS (as of 2024-09-16). To add console on startup use
 
 ### Plugins
 
-#### Paste To UE
-
-My Blender add-on for auto mesh separation and copying objects to UE as blueprints
-
-* https://github.com/joric/paste_to_ue
-
-There's a similar simple plugin that supports instancing (rather, just copying coordinates to UE):
-
-* https://github.com/NazzarenoGiannelli/coordiknight
-
 #### BlenderTools
 
 **Upd.** 2024-09-16 it seems like blender tools are migrating to https://github.com/poly-hammer/BlenderTools
@@ -33,6 +23,11 @@ Multicast Bind Address in unreal was 127.0.0.1. switched to 0.0.0.0 and it start
 switched back to 127.0.0.1 and it kept working. seems to be an initialization issue? (Windows)
 
 Does not reuse materials if there are different folders.
+
+#### Paste To UE
+
+* https://github.com/joric/paste_to_ue My Blender add-on for auto mesh separation and copying objects to UE as blueprints
+* https://github.com/NazzarenoGiannelli/coordiknight A similar plugin that supports instancing (copies coordinates to UE)
 
 ### Misc
 
