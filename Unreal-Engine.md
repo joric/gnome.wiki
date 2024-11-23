@@ -1,5 +1,3 @@
-## Unreal Engine
-
 ### Themes
 
 * https://www.reddit.com/r/unrealengine/comments/ulswzw/is_there_no_way_to_load_a_theme_in_ue5
