@@ -1,7 +1,5 @@
 Welcome to the gnome wiki! See [[history]] article for the timeline.
 
-## Models
-
 Maps were taken from the [GnomE](http://files.viateam.ru/games/gnome.zip) game ([topic](http://www.gamedev.ru/projects/forum/?id=93344)) and converted with my [io_scene_b3d](https://github.com/joric/io_scene_b3d).
 
 Some models here made by me from reference images (since 2008) and placed in the public domain.
