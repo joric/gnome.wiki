@@ -21,9 +21,7 @@ switched back to 127.0.0.1 and it kept working. seems to be an initialization is
 
 Does not reuse materials if there are different folders.
 
-**Upd.** 2024-09-16 it seems like blender tools are migrating to https://github.com/poly-hammer/BlenderTools
-
-See https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160
+**Upd.** 2024-09-16 it seems like blender tools are migrating to https://github.com/poly-hammer/BlenderTools (see [#737](https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160)).
 
 #### Paste To UE
 
