@@ -25,8 +25,8 @@ Does not reuse materials if there are different folders.
 
 #### Paste To UE
 
-* https://github.com/joric/paste_to_ue My Blender add-on for auto mesh separation and copying objects to UE as blueprints
-* https://github.com/NazzarenoGiannelli/coordiknight A similar plugin that supports instancing (copies coordinates to UE)
+* https://github.com/joric/paste_to_ue My Blender add-on for mesh separation and copying objects to UE as blueprints
+* https://github.com/NazzarenoGiannelli/coordiknight A similar plugin that supports instancing (copies coordinates)
 
 ### Misc
 
