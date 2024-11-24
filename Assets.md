@@ -1,6 +1,8 @@
 Some models were made by me from reference images (since 2008) and placed in the public domain.
 I'm mostly responsible for the final model geometry, reference images (sometimes reused as textures) belong to their owners.
 
+## Base Models
+
 ### Gnome
 
 Original 3D Canvas model ([source][gnome_asci_canvas_ref]) by [Asci][asci] ([source][gnome_asci_model_ref]), initial texture mapping by [viv][viv] ([source][gnome_viv_ref]), first survived model with the geometry imported from the original model and custom texture mapping by [Dam0b][dam0b] ([source][gnome_dam0b_ref]), first 3ds Max rig by [irDis][irdis] ([source][irdis_ref]) note that the original texture was lost ([source][gnome_asci_lost_ref]) and the model was remapped using planar projection of the original front view screenshot. See the [[History]] article for the full timeline.
@@ -129,6 +131,7 @@ Virtalyot | Spaceship
 ### GnomE
 
 Game by [avel](https://gamedev.ru/users/?id=26869), released April 1st 2009. Includes modified Gnome model with animations and other models.
+Written in Blitz BASIC.
 
 * Forum topic: http://www.gamedev.ru/projects/forum/?id=93344
 * Download: https://drive.google.com/file/d/1DdxeyMoCZ0ikw3QHgVkmkZCi5FpWHOxP
