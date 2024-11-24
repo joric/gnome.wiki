@@ -1,5 +1,3 @@
-## Blender
-
 Current Blender is now 4.2 LTS (as of 2024-09-16). To add console on startup use "blender -con".
 
 ### Plugins
