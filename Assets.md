@@ -130,7 +130,7 @@ Virtalyot | Spaceship
 
 ### GnomE
 
-Published by [avel](https://gamedev.ru/users/?id=26869), released April 1st 2009. Includes modified Gnome model with animations.
+Published by [avel](https://gamedev.ru/users/?id=26869), April 1st 2009. Includes modified Gnome model with animations.
 Written in Blitz BASIC. Developed by H@NON, avel, Leray, Atomikc.
 
 * Forum topic: http://www.gamedev.ru/projects/forum/?id=93344
