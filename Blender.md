@@ -15,7 +15,7 @@ How to use:
 * In Unreal Project Settings search and enable "Python Remote Execution". Now "Send To Unreal" will work with editor.
 * You can also untick Unreal Editor Settings, "Use Less CPU when in Background" so Unreal updates in background.
 * In Blender, go to Pipeline - Export - "Push Assets" (formerly "Send to Unreal"), objects appear in Unreal/untitled_category.
-* When exporting multiple animations, switch to Nonlinear Animation pane and add as NLA Tracks or you get only one.
+* When exporting multiple animations, add all animations as NLA Tracks or you get only one animation in the final result.
 
 #### Plugin Settings
 
