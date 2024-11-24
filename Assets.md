@@ -150,16 +150,7 @@ For UE:
 * Works with Auto Rig Pro, needs some adjustments
 * Gnome is about 170-180 cm tall, blender animation is 5.45m, looks like it was pre-scaled on export.
   if we multiply 545 by 0.3125 (GnomE map scale) we get 170.3 which is about right
-* Snowman is about 15 meters as well
-
-Levels:
-
-* level 0 - Training - very small training level
-* level 1 - Promenade - large green field with a huge wall
-* level 2 - Megabottle - circular level with a huge bottle (instancing issue: trees are warped)
-* level 3 - Dream - really long and narrow training level made of boards
-* level 4 - Berries - green field with flowers and pipes
-* level 5 - Father Frost - winter level with a christmas tree
+* Snowman is about 15 meters tall as well
 
 ## Resources
 
