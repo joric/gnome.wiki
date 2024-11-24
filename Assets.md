@@ -137,7 +137,7 @@ Written in Blitz BASIC. Developed by H@NON, avel, Leray, Atomikc.
 * Official site: http://avelnet.3dn.ru/gnome/
 * Download mirror: https://drive.google.com/file/d/1DdxeyMoCZ0ikw3QHgVkmkZCi5FpWHOxP
 
-Models were converted with [io_scene_b3d](https://github.com/joric/io_scene_b3d). Animations converted with [FragMOTION](http://www.fragmosoft.com).
+Models and maps were converted with [io_scene_b3d](https://github.com/joric/io_scene_b3d). Animations converted with [FragMOTION](http://www.fragmosoft.com).
 
 * Default height: 5.45 units (5.45" = 166.116 cm)
 * Medved: default height: 1327 units (both in b3d and smd)
@@ -151,7 +151,7 @@ For UE:
   if we multiply 545 by 0.3125 (GnomE map scale) we get 170.3 which is about right
 * Snowman is about 15 meters as well
 
-Maps were converted with with [io_scene_b3d](https://github.com/joric/io_scene_b3d).
+Levels:
 
 * level 0 - Training - very small training level
 * level 1 - Promenade - large green field with a huge wall
