@@ -29,6 +29,8 @@ gnomeall.jpg | gnomeall2.jpg | gnomeallgird.jpg | gnomeall.JPG | yad.jpg
 [gnome_t1]: https://joric.github.io/gnome/src/Assets/models/gnome/gnomeall.JPG
 [gnome_t2]: https://joric.github.io/gnome/src/Assets/models/gnome/textures/yad.jpg
 
+Also see [Ahu Ko Te Riku, the only complete moai on Easter Island](https://imaginarapanui.com/en/ahu-ko-te-riku-the-only-complete-moai-on-easter-island/)
+
 ### Castle
 
 Based on the reference image by [Asci][asci] ([source][gnome_thread]), original textures are from BodyPaint 3D ([S019_c.jpg][gnomeland_bp1], [Dirtg02c.jpg][gnomeland_bp2]), modelling and texture mapping by [Joric][joric], note that the main building originally was [hexagonal][gnomeland_asci_note].
