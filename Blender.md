@@ -24,7 +24,7 @@ Plugin settings, Pipeline - Export - Settings Dialog:
 * Move all geometry under Export folder, unchild meshes you want to be individual
 * Press Ctrl + Shift + P to push assets
 
-#### Plugin Issues
+Issues:
 
 * https://forums.unrealengine.com/t/skeleton-does-not-exist-in-the-project-blender-send-to-unreal-plugin-error/739412/2
 * If remote execution doesn't try setting Multicast Bind Address in Unreal to 0.0.0.0 and back to 127.0.0.1.
