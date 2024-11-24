@@ -136,6 +136,7 @@ Virtalyot by [INQ][inq], made as a test task, shows some gnome-like potential. A
 ### Spaceship
 
 * Spaceship (by max_bi) https://gamedev.ru/art/forum/?id=144384
+* Reconstruction model (Local to this wiki): [spaceship.blend.zip](https://github.com/user-attachments/files/17893526/spaceship.blend.zip)
 
 ![ship2](https://github.com/user-attachments/assets/95b54915-a722-44fe-aeca-b6607f294589)
 
