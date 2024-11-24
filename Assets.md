@@ -131,7 +131,7 @@ Virtalyot by [INQ][inq], made as a test task, shows some gnome-like potential. A
 * Reconstruction by [Joric]: [yadozavr.blend.zip](https://github.com/user-attachments/files/17893531/yadozavr.blend.zip)
 
 
-monster.253576.jpg | monster.253577.jpg
+253576.jpg | 253577.jpg
 --|--
 ![monster 253576](https://github.com/user-attachments/assets/6d0d7178-a1f6-4abc-a5ac-dfba1259fb7a) | ![monster 253577](https://github.com/user-attachments/assets/92e14901-22a1-41f3-8ee2-61a4244e7819)
 
