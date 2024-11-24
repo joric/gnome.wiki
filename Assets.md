@@ -151,7 +151,9 @@ Models and maps can be converted with [io_scene_b3d](https://github.com/joric/io
 
 * Colin's bear https://www.youtube.com/watch?v=FiARsQSlzDc
 * Tons of free models by Quaternus: https://quaternius.com/index.html (Licence CC0, completely free, no credit).
-* Also see tutorials here https://quaternius.com/tutorials.html
+* Also see modelling tutorials here https://quaternius.com/tutorials.html
+
+Also see [[Blender]], [[Unreal Engine]].
 
 [asci]: https://gamedev.ru/users/?id=11394
 [polter]: https://gamedev.ru/users/?id=22663
