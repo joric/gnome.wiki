@@ -3,7 +3,7 @@ I'm mostly responsible for the final model geometry, reference images (sometimes
 
 ### Gnome
 
-Original 3D Canvas model ([source][gnome_asci_canvas_ref]) by [Asci][asci] ([source][gnome_asci_model_ref]), initial texture mapping by [viv][viv] ([source][gnome_viv_ref]), first survived model with the geometry imported from the original model and custom texture mapping by [Dam0b][dam0b] ([source][gnome_dam0b_ref]), first 3ds Max rig by [irDis][irdis] ([source][irdis_ref]) note that the original texture was lost ([source][gnome_asci_lost_ref]) and the model was remapped using planar projection of the original front view screenshot 
+Original 3D Canvas model ([source][gnome_asci_canvas_ref]) by [Asci][asci] ([source][gnome_asci_model_ref]), initial texture mapping by [viv][viv] ([source][gnome_viv_ref]), first survived model with the geometry imported from the original model and custom texture mapping by [Dam0b][dam0b] ([source][gnome_dam0b_ref]), first 3ds Max rig by [irDis][irdis] ([source][irdis_ref]) note that the original texture was lost ([source][gnome_asci_lost_ref]) and the model was remapped using planar projection of the original front view screenshot.
 
 * [gnome1.max][gnome_max] by [Dam0b][dam0b]
 * [gnomskintex.max][gnome_rig] by [irDis][irdis]
@@ -19,10 +19,9 @@ Original 3D Canvas model ([source][gnome_asci_canvas_ref]) by [Asci][asci] ([sou
 [gnome_viv_ref]: http://www.gamedev.ru/art/forum/?id=5592&page=34#m507
 [gnome_dam0b_ref]: http://www.gamedev.ru/art/forum/?id=5592&page=35#m514
 
-Preview | Side | Grid | Texture1 | Texture2
+gnomeall.jpg | gnomeall2.jpg | gnomeallgird.jpg | gnomeall.JPG | yad.jpg
 ---|---|---|---|---
 ![][gnome_i1]|![][gnome_i2]|![][gnome_i3]|![][gnome_t1]|![][gnome_t2]
-
 
 [gnome_i1]: https://joric.github.io/gnome/src/Assets/models/gnome/textures/gnomeall.jpg
 [gnome_i2]: https://joric.github.io/gnome/src/Assets/models/gnome/textures/gnomeall2.jpg
@@ -30,25 +29,88 @@ Preview | Side | Grid | Texture1 | Texture2
 [gnome_t1]: https://joric.github.io/gnome/src/Assets/models/gnome/gnomeall.JPG
 [gnome_t2]: https://joric.github.io/gnome/src/Assets/models/gnome/textures/yad.jpg
 
-### GnomeLand
+### Castle
 
-[gnomeland.blend][gnomeland_blend] by [Joric][joric] | Based on the reference image by [Asci][asci] ([source][gnome_thread]), main textures taken from BodyPaint 3D ([S019_c.jpg][gnomeland_bp1], [Dirtg02c.jpg][gnomeland_bp2]), modelling and texture mapping by [Joric][joric], note that the main building originally was hexagonal ([source][gnomeland_asci_hex_ref])| ![][gnomeland_i1] | ![][gnomeland_t1] ![][gnomeland_t2] ![][gnomeland_t3] ![][gnomeland_t4]
+Based on the reference image by [Asci][asci] ([source][gnome_thread]), original textures are from BodyPaint 3D ([S019_c.jpg][gnomeland_bp1], [Dirtg02c.jpg][gnomeland_bp2]), modelling and texture mapping by [Joric][joric], note that the main building originally was [hexagonal][gnomeland_asci_note].
 
-### GnomeCar
+* [gnomeland.blend][gnomeland_blend] by [Joric][joric]
 
-[gnomecar.blend][gnomecar_blend] by [Joric][joric]| Based on the reference image by [Dart_Vader][dart_vader] ([source][gnomecar_ref]) modelling and texture mapping by [Joric][joric], [gnomecar_alt][alt image] | ![][gnomecar_i1] | ![][gnomecar_t1] ![][gnomecar_t2]
-[gnomedog.blend][gnomedog_blend] by [Joric][joric]| Based on the reference image by [Polter][polter] ([source][gnomedog_ref]) modelling and texture mapping by [Joric][joric] | ![][gnomedog_i1] ![][gnomedog_i2] | ![][gnomedog_i1]
+gnomeland.3_4.jpg | GLBRICKS.JPG | GLGROUND.JPG | GLWIND01.JPG | GLWIND02.JPG
+---|---|---|---|---
+![][gnomeland_i1] | ![][gnomeland_t1] | ![][gnomeland_t2] | ![][gnomeland_t3] | ![][gnomeland_t4]
+
+[gnomeland_blend]: https://joric.github.io/gnome/src/Assets/models/gnomeland/gnomeland.blend
+[gnomeland_asci_note]: https://gamedev.ru/art/forum/?id=5592&page=401#m6000
+[gnomeland_bp1]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/S019_c.jpg
+[gnomeland_bp2]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/Dirtg02c.jpg
+
+[gnomeland_i1]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/gnomeland.3_4.jpg
+[gnomeland_t1]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/GLBRICKS.JPG
+[gnomeland_t2]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/GLGROUND.JPG
+[gnomeland_t3]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/GLWIND01.JPG
+[gnomeland_t4]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/GLWIND02.JPG
+
+### Car
+
+Based on the reference image by [Dart_Vader][dart_vader] ([source][gnomecar_thread]) modelling and texture mapping by [Joric][joric].
+There's also an alternative car by the Dart_Vader [here][gnomecar_alt_thread].
+
+* [gnomecar.blend][gnomecar_blend] by [Joric][joric]
+
+gnomecar_orig.jpg | GC_BODY.JPG | GC_WHEEL.JPG
+--|--|--
+![][gnomecar_i1] | ![][gnomecar_t1] | ![][gnomecar_t2]
+
+
+[gnomecar_blend]: https://joric.github.io/gnome/src/Assets/models/gnomecar/gnomecar.blend
+[gnomecar_thread]: http://www.gamedev.ru/projects/forum/?id=8855&page=2#m16
+[gnomecar_i1]: https://joric.github.io/gnome/src/Assets/models/gnomecar/textures/gnomecar_orig.jpg
+[gnomecar_t1]: https://joric.github.io/gnome/src/Assets/models/gnomecar/textures/GC_BODY.JPG 
+[gnomecar_t2]: https://joric.github.io/gnome/src/Assets/models/gnomecar/textures/GC_WHEEL.JPG
+[gnomecar_alt_thread]: http://www.gamedev.ru/projects/forum/?id=8855&page=2#m16
+
+### Dog
+
+Based on the reference image by [Polter][polter] ([source][gnomedog_ref]) modelling and texture mapping by [Joric][joric].
+
+* [gnomedog.blend][gnomedog_blend] by [Joric][joric]
+
+gnomedog.jpg | gnomedog_tb.png
+--|--
+![][gnomedog_i1] | ![][gnomedog_i2]
+
+[gnomedog_blend]: https://joric.github.io/gnome/src/Assets/models/gnomedog/gnomedog.blend
+[gnomedog_ref]: http://www.gamedev.ru/art/forum/?id=5592&page=156#m2335
+[gnomedog_i1]: https://joric.github.io/gnome/src/Assets/models/gnomedog/textures/gnomedog.jpg
+[gnomedog_i2]: https://joric.github.io/gnome/src/Assets/models/gnomedog/textures/gnomedog_tb.png
 
 ### Swiborg
 
-[swiborg.blend][swiborg_blend] by [Joric][joric] | Based on the reference image and original texture by [Zudl][zudl] ([source][swiborg_ref]) modelling and texture mapping (default sphere and default spherical mapping) by [Joric][joric] | ![][swiborg_i1] | ![][swiborg_t1]
+Based on the reference image and original texture by [Zudl][zudl] ([source][swiborg_ref]) modelling and texture mapping (default sphere and default spherical mapping) by [Joric][joric]
+
+* [swiborg.blend][swiborg_blend] by [Joric][joric] 
+
+Sharnf8.jpg | swiborg.jpg
+--|--
+![][swiborg_i1] | ![][swiborg_t1]
+
+[swiborg_blend]: https://joric.github.io/gnome/src/Assets/models/swiborg/swiborg.blend
+[swiborg_ref]: http://www.gamedev.ru/flame/forum/?id=66447
+[swiborg_i1]: https://joric.github.io/gnome/src/Assets/models/swiborg/textures/Sharnf8.jpg
+[swiborg_t1]: https://joric.github.io/gnome/src/Assets/models/swiborg/textures/swiborg.jpg
 
 ### Virtalyot
 
 Virtalyot by [INQ][inq], made as a test task, shows some gnome-like potential. All original sources are lost, unfortunately. 
 
-[virtalyot.blend][virtalyot_blend] by [INQ][inq]
+* [virtalyot.blend][virtalyot_blend] by [INQ][inq]
+
 ![][virtalyot_i1]
+
+[virtalyot_blend]: https://joric.github.io/gnome/archive/virtalyot.zip
+[virtalyot_i1]: https://user-images.githubusercontent.com/852547/182543928-65e2099c-65eb-4243-b3bb-a7507b460f3f.jpg
+[inq]: https://gamedev.ru/users/?id=6
+
 
 [asci]: https://gamedev.ru/users/?id=11394
 [polter]: https://gamedev.ru/users/?id=22663
@@ -59,38 +121,6 @@ Virtalyot by [INQ][inq], made as a test task, shows some gnome-like potential. A
 [zudl]: https://gamedev.ru/users/?id=29656
 [irdis]: https://gamedev.ru/users/?id=31379
 [irdis_ref]: http://shtirlic.com/wiki/gnome
-[inq]: https://gamedev.ru/users/?id=6
-
-
-[gnomeland_blend]: https://joric.github.io/gnome/src/Assets/models/gnomeland/gnomeland.blend
-[gnomeland_asci_hex_ref]: https://gamedev.ru/art/forum/?id=5592&page=401#m6000
-[gnomeland_i1]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/gnomeland.3_4.jpg
-[gnomeland_t1]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/GLBRICKS.JPG
-[gnomeland_t2]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/GLGROUND.JPG
-[gnomeland_t3]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/GLWIND01.JPG
-[gnomeland_t4]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/GLWIND02.JPG
-[gnomeland_bp1]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/S019_c.jpg
-[gnomeland_bp2]: https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/Dirtg02c.jpg
-
-[gnomecar_blend]: https://joric.github.io/gnome/src/Assets/models/gnomecar/gnomecar.blend
-[gnomecar_ref]: http://www.gamedev.ru/projects/forum/?id=8855&page=2#m16
-[gnomecar_i1]: https://joric.github.io/gnome/src/Assets/models/gnomecar/textures/gnomecar_orig.jpg
-[gnomecar_t1]: https://joric.github.io/gnome/src/Assets/models/gnomecar/textures/GC_BODY.JPG 
-[gnomecar_t2]: https://joric.github.io/gnome/src/Assets/models/gnomecar/textures/GC_WHEEL.JPG
-[gnomecar_alt]: http://www.gamedev.ru/projects/forum/?id=8855&page=2#m16
-
-[gnomedog_blend]: https://joric.github.io/gnome/src/Assets/models/gnomedog/gnomedog.blend
-[gnomedog_ref]: http://www.gamedev.ru/art/forum/?id=5592&page=156#m2335
-[gnomedog_i1]: https://joric.github.io/gnome/src/Assets/models/gnomedog/textures/gnomedog.jpg
-[gnomedog_i2]: https://joric.github.io/gnome/src/Assets/models/gnomedog/textures/gnomedog_tb.png
-
-[swiborg_blend]: https://joric.github.io/gnome/src/Assets/models/swiborg/swiborg.blend
-[swiborg_ref]: http://www.gamedev.ru/flame/forum/?id=66447
-[swiborg_i1]: https://joric.github.io/gnome/src/Assets/models/swiborg/textures/Sharnf8.jpg
-[swiborg_t1]: https://joric.github.io/gnome/src/Assets/models/swiborg/textures/swiborg.jpg
-
-[virtalyot_blend]: https://joric.github.io/gnome/archive/virtalyot.zip
-[virtalyot_i1]: https://user-images.githubusercontent.com/852547/182543928-65e2099c-65eb-4243-b3bb-a7507b460f3f.jpg
 
 #### Spaceship
 
@@ -98,21 +128,18 @@ Virtalyot by [INQ][inq], made as a test task, shows some gnome-like potential. A
 
 ![ship2](https://github.com/user-attachments/assets/95b54915-a722-44fe-aeca-b6607f294589)
 
-#### Car
-
-* Car (by Dart_Vader) http://www.gamedev.ru/projects/forum/?id=8855&page=2#m16
-
 #### Monster
 
 * Monster (aka Yadozavr, aka Horse, by render.ru, via Strannik1988): https://gamedev.ru/art/forum/?id=5592&page=336&m=973921#m5038
 * Taken from render.ru http://www.render.ru/forum/viewtopic.php?topic_id=110934
 
-![monster 253576](https://github.com/user-attachments/assets/6d0d7178-a1f6-4abc-a5ac-dfba1259fb7a)
-![monster 253577](https://github.com/user-attachments/assets/92e14901-22a1-41f3-8ee2-61a4244e7819)
+monster.253576.jpg | monster.253577.jpg
+--|--
+![monster 253576](https://github.com/user-attachments/assets/6d0d7178-a1f6-4abc-a5ac-dfba1259fb7a) | ![monster 253577](https://github.com/user-attachments/assets/92e14901-22a1-41f3-8ee2-61a4244e7819)
 
 ### GnomE game
 
-Some maps were taken from the [GnomE](http://files.viateam.ru/games/gnome.zip) game ([topic](http://www.gamedev.ru/projects/forum/?id=93344)) and converted with my [io_scene_b3d](https://github.com/joric/io_scene_b3d).
+Some maps and models were taken from the [GnomE](http://files.viateam.ru/games/gnome.zip) game ([topic](http://www.gamedev.ru/projects/forum/?id=93344)) and converted with my [io_scene_b3d](https://github.com/joric/io_scene_b3d).
 
 #### GnomE Model
 
