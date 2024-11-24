@@ -101,19 +101,6 @@ Sharnf8.jpg | swiborg.jpg
 [swiborg_i1]: https://joric.github.io/gnome/src/Assets/models/swiborg/textures/Sharnf8.jpg
 [swiborg_t1]: https://joric.github.io/gnome/src/Assets/models/swiborg/textures/swiborg.jpg
 
-### Virtalyot
-
-Virtalyot by [INQ][inq], made as a test task, shows some gnome-like potential. All original sources are lost, unfortunately. 
-
-* [virtalyot.blend][virtalyot_blend] by [INQ][inq]
-
-![][virtalyot_i1]
-
-[virtalyot_blend]: https://joric.github.io/gnome/archive/virtalyot.zip
-[virtalyot_i1]: https://user-images.githubusercontent.com/852547/182543928-65e2099c-65eb-4243-b3bb-a7507b460f3f.jpg
-[inq]: https://gamedev.ru/users/?id=6
-
-
 ### Yadozavr
 
 * Monster (aka Yadozavr, aka Horse, by some render.ru member, via Strannik1988): https://gamedev.ru/art/forum/?id=5592&page=336&m=973921#m5038
@@ -124,12 +111,20 @@ Virtalyot by [INQ][inq], made as a test task, shows some gnome-like potential. A
 --|--
 ![monster 253576](https://github.com/user-attachments/assets/6d0d7178-a1f6-4abc-a5ac-dfba1259fb7a) | ![monster 253577](https://github.com/user-attachments/assets/92e14901-22a1-41f3-8ee2-61a4244e7819)
 
-### Spaceship
 
-* Spaceship (by max_bi) https://gamedev.ru/art/forum/?id=144384
-* Reconstruction by [joric]: [spaceship.blend.zip](https://github.com/user-attachments/files/17893526/spaceship.blend.zip)
+### Misc
 
-![ship2](https://github.com/user-attachments/assets/95b54915-a722-44fe-aeca-b6607f294589)
+
+* [virtalyot.blend][virtalyot_blend] by [INQ][inq] shows some gnome-like potential. All original sources are lost, unfortunately. 
+* Spaceship (by max_bi) https://gamedev.ru/art/forum/?id=144384. Reconstruction by [joric]: [spaceship.blend.zip](https://github.com/user-attachments/files/17893526/spaceship.blend.zip)
+
+Virtalyot | Spaceship
+---|---
+![][virtalyot_i1] | ![ship2](https://github.com/user-attachments/assets/95b54915-a722-44fe-aeca-b6607f294589)
+
+[virtalyot_blend]: https://joric.github.io/gnome/archive/virtalyot.zip
+[virtalyot_i1]: https://user-images.githubusercontent.com/852547/182543928-65e2099c-65eb-4243-b3bb-a7507b460f3f.jpg
+[inq]: https://gamedev.ru/users/?id=6
 
 ### GnomE game
 
