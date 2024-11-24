@@ -146,7 +146,6 @@ Models and maps can be converted with [io_scene_b3d](https://github.com/joric/io
 * Medved: default height: 1327 units (both in b3d and smd)
 * Ded: default height 15.5 units
 * Snowman is about 15 meters tall as well
-* Maps: default map scale for the engine against the models is 0.3125
 
 ## Resources
 
