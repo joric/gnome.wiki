@@ -1,4 +1,4 @@
-Some models were made by me from reference images (since 2008) and placed in the public domain.
+Models were made by me (unless stated otherwise) from reference images (since 2008) and placed in the public domain.
 I'm mostly responsible for the final model geometry, reference images (sometimes reused as textures) belong to their owners.
 
 ## Base Models
