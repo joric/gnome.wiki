@@ -115,7 +115,7 @@ Sharnf8.jpg | swiborg.jpg
 ### Misc
 
 
-* [virtalyot.blend][virtalyot_blend] by [INQ][inq] shows some gnome-like potential. All original sources are lost, unfortunately. 
+* Virtalyot [virtalyot.blend][virtalyot_blend] by [INQ][inq] shows some gnome-like potential. All original sources are lost, unfortunately. 
 * Spaceship (by max_bi) https://gamedev.ru/art/forum/?id=144384. Reconstruction by [joric]: [spaceship.blend.zip](https://github.com/user-attachments/files/17893526/spaceship.blend.zip)
 
 Virtalyot | Spaceship
