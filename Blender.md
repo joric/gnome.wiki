@@ -17,9 +17,7 @@ How to use:
 * In Blender, go to Pipeline - Export - "Push Assets" (formerly "Send to Unreal"), objects appear in Unreal/untitled_category.
 * When exporting multiple animations, add all animations as NLA Tracks or you get only one animation in the final result.
 
-#### Plugin Settings
-
-In the Pipeline - Export - Settings Dialog:
+Plugin settings, Pipeline - Export - Settings Dialog:
 
 * Paths - /Game/ImportedAssets/AssetName (leave "Game" as is, it substitutes "ProjectName/Content" folder for RPC)
 * Export - Extensions - Automatically add affixes on export [x] Remove affixes after export [x] Combine assets [Child meshes]
