@@ -135,8 +135,8 @@ Written in Blitz BASIC. Developed by H@NON, avel, Leray, Atomikc.
 
 * Forum topic: http://www.gamedev.ru/projects/forum/?id=93344
 * Official site: http://avelnet.3dn.ru/gnome/
-* Download mirror: https://disk.yandex.ru/d/ReXLmKzvdMk4PA (from [forum](https://gamedev.ru/projects/forum/?id=93344&page=15&m=5357445#m210))
-* Download mirror: https://drive.google.com/file/d/1DdxeyMoCZ0ikw3QHgVkmkZCi5FpWHOxP
+* Download mirror 1: https://disk.yandex.ru/d/ReXLmKzvdMk4PA (from [forum](https://gamedev.ru/projects/forum/?id=93344&page=15&m=5357445#m210))
+* Download mirror 2: https://drive.google.com/file/d/1DdxeyMoCZ0ikw3QHgVkmkZCi5FpWHOxP
 
 Models and maps were converted with [io_scene_b3d](https://github.com/joric/io_scene_b3d). Animations converted with [FragMOTION](http://www.fragmosoft.com).
 
