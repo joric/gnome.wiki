@@ -7,7 +7,7 @@ Original 3D Canvas model ([source][gnome_asci_canvas_ref]) by [Asci][asci] ([sou
 
 * [gnome1.max][gnome_max] by [Dam0b][dam0b]
 * [gnomskintex.max][gnome_rig] by [irDis][irdis]
-* [gnome.blend][gnome_blend] by [Joric][joric]
+* [gnome.blend][gnome_blend] by [joric]
 
 [gnome_thread]: http://www.gamedev.ru/art/forum/?id=5592
 [gnome_max]: https://joric.github.io/gnome/archive/gnome_max.zip
@@ -33,9 +33,9 @@ Also see [Ahu Ko Te Riku, the only complete moai on Easter Island](https://imagi
 
 ### Castle
 
-Based on the reference image by [Asci][asci] ([source][gnome_thread]), original textures are from BodyPaint 3D ([S019_c.jpg][gnomeland_bp1], [Dirtg02c.jpg][gnomeland_bp2]), modelling and texture mapping by [Joric][joric], note that the main building originally was [hexagonal][gnomeland_asci_note].
+Based on the reference image by [Asci][asci] ([source][gnome_thread]), original textures are from BodyPaint 3D ([S019_c.jpg][gnomeland_bp1], [Dirtg02c.jpg][gnomeland_bp2]), modelling and texture mapping by [joric], note that the main building originally was [hexagonal][gnomeland_asci_note].
 
-* [gnomeland.blend][gnomeland_blend] by [Joric][joric]
+* [gnomeland.blend][gnomeland_blend] by [joric]
 
 gnomeland.3_4.jpg | GLBRICKS.JPG | GLGROUND.JPG | GLWIND01.JPG | GLWIND02.JPG
 ---|---|---|---|---
@@ -54,10 +54,10 @@ gnomeland.3_4.jpg | GLBRICKS.JPG | GLGROUND.JPG | GLWIND01.JPG | GLWIND02.JPG
 
 ### Car
 
-Based on the reference image by [Dart_Vader][dart_vader] ([source][gnomecar_thread]) modelling and texture mapping by [Joric][joric].
+Based on the reference image by [Dart_Vader][dart_vader] ([source][gnomecar_thread]) modelling and texture mapping by [joric].
 There's also an alternative car by the Dart_Vader [here][gnomecar_alt_thread].
 
-* [gnomecar.blend][gnomecar_blend] by [Joric][joric]
+* [gnomecar.blend][gnomecar_blend] by [joric]
 
 gnomecar_orig.jpg | GC_BODY.JPG | GC_WHEEL.JPG
 --|--|--
@@ -73,9 +73,9 @@ gnomecar_orig.jpg | GC_BODY.JPG | GC_WHEEL.JPG
 
 ### Dog
 
-Based on the reference image by [Polter][polter] ([source][gnomedog_ref]) modelling and texture mapping by [Joric][joric].
+Based on the reference image by [Polter][polter] ([source][gnomedog_ref]) modelling and texture mapping by [joric].
 
-* [gnomedog.blend][gnomedog_blend] by [Joric][joric]
+* [gnomedog.blend][gnomedog_blend] by [joric]
 
 gnomedog.jpg | gnomedog_tb.png
 --|--
@@ -88,9 +88,9 @@ gnomedog.jpg | gnomedog_tb.png
 
 ### Swiborg
 
-Based on the reference image and original texture by [Zudl][zudl] ([source][swiborg_ref]) modelling and texture mapping (default sphere and default spherical mapping) by [Joric][joric]
+Based on the reference image and original texture by [Zudl][zudl] ([source][swiborg_ref]) modelling and texture mapping (default sphere and default spherical mapping) by [joric]
 
-* [swiborg.blend][swiborg_blend] by [Joric][joric] 
+* [swiborg.blend][swiborg_blend] by [joric] 
 
 Sharnf8.jpg | swiborg.jpg
 --|--
@@ -114,32 +114,20 @@ Virtalyot by [INQ][inq], made as a test task, shows some gnome-like potential. A
 [inq]: https://gamedev.ru/users/?id=6
 
 
-[asci]: https://gamedev.ru/users/?id=11394
-[polter]: https://gamedev.ru/users/?id=22663
-[dart_vader]: https://gamedev.ru/users/?id=19207
-[joric]: https://github.com/joric
-[dam0b]: https://gamedev.ru/users/?id=18641
-[viv]: https://gamedev.ru/users/?id=2499
-[zudl]: https://gamedev.ru/users/?id=29656
-[irdis]: https://gamedev.ru/users/?id=31379
-[irdis_ref]: http://shtirlic.com/wiki/gnome
-
 ### Yadozavr
 
 * Monster (aka Yadozavr, aka Horse, by some render.ru member, via Strannik1988): https://gamedev.ru/art/forum/?id=5592&page=336&m=973921#m5038
 * Taken from render.ru http://www.render.ru/forum/viewtopic.php?topic_id=110934 (404)
-* Reconstruction by [Joric]: [yadozavr.blend.zip](https://github.com/user-attachments/files/17893531/yadozavr.blend.zip)
-
+* Reconstruction by [joric]: [yadozavr.blend.zip](https://github.com/user-attachments/files/17893531/yadozavr.blend.zip)
 
 253576.jpg | 253577.jpg
 --|--
 ![monster 253576](https://github.com/user-attachments/assets/6d0d7178-a1f6-4abc-a5ac-dfba1259fb7a) | ![monster 253577](https://github.com/user-attachments/assets/92e14901-22a1-41f3-8ee2-61a4244e7819)
 
-
 ### Spaceship
 
 * Spaceship (by max_bi) https://gamedev.ru/art/forum/?id=144384
-* Reconstruction by [Joric]: [spaceship.blend.zip](https://github.com/user-attachments/files/17893526/spaceship.blend.zip)
+* Reconstruction by [joric]: [spaceship.blend.zip](https://github.com/user-attachments/files/17893526/spaceship.blend.zip)
 
 ![ship2](https://github.com/user-attachments/assets/95b54915-a722-44fe-aeca-b6607f294589)
 
@@ -176,3 +164,13 @@ For UE:
   License: CC0: Public domain, completely free to use in both personal and commercial projects (no credit required).
 * https://quaternius.com/index.html Same guy (Quaternus), tons of free models 
 * Also see tutorials here https://quaternius.com/tutorials.html
+
+[asci]: https://gamedev.ru/users/?id=11394
+[polter]: https://gamedev.ru/users/?id=22663
+[dart_vader]: https://gamedev.ru/users/?id=19207
+[joric]: https://github.com/joric
+[dam0b]: https://gamedev.ru/users/?id=18641
+[viv]: https://gamedev.ru/users/?id=2499
+[zudl]: https://gamedev.ru/users/?id=29656
+[irdis]: https://gamedev.ru/users/?id=31379
+[irdis_ref]: http://shtirlic.com/wiki/gnome
