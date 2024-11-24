@@ -10,7 +10,7 @@ Model | Sources | Reference Images | Textures
 ------|--------|---------|---------
 [gnome1.max][gnome_max] by [Dam0b][dam0b] [gnomskintex.max][gnome_rig] by [irDis][irdis] [gnome.blend][gnome_blend] by [Joric][joric]|Original 3D Canvas model ([source][gnome_asci_canvas_ref]) by [Asci][asci] ([source][gnome_asci_model_ref]), initial texture mapping by [viv][viv] ([source][gnome_viv_ref]), first survived model with the geometry imported from the original model and custom texture mapping by [Dam0b][dam0b] ([source][gnome_dam0b_ref]), first 3ds Max rig by [irDis][irdis] ([source][irdis_ref]) note that the original texture was lost ([source][gnome_asci_lost_ref]) and the model was remapped using planar projection of the original front view screenshot | ![][gnome_i1] ![][gnome_i2] ![][gnome_i3] | ![][gnome_t1] ![][gnome_t2]
 [gnomeland.blend][gnomeland_blend] by [Joric][joric] | Based on the reference image by [Asci][asci] ([source][gnome_thread]), main textures taken from BodyPaint 3D ([S019_c.jpg][gnomeland_bp1], [Dirtg02c.jpg][gnomeland_bp2]), modelling and texture mapping by [Joric][joric], note that the main building originally was hexagonal ([source][gnomeland_asci_hex_ref])| ![][gnomeland_i1] | ![][gnomeland_t1] ![][gnomeland_t2] ![][gnomeland_t3] ![][gnomeland_t4]
-[gnomecar.blend][gnomecar_blend] by [Joric][joric]| Based on the reference image by [Dart_Vader][dart_vader] ([source][gnomecar_ref]) modelling and texture mapping by [Joric][joric] | ![][gnomecar_i1] | ![][gnomecar_t1] ![][gnomecar_t2]
+[gnomecar.blend][gnomecar_blend] by [Joric][joric]| Based on the reference image by [Dart_Vader][dart_vader] ([source][gnomecar_ref]) modelling and texture mapping by [Joric][joric], [gnomecar_alt][alt image] | ![][gnomecar_i1] | ![][gnomecar_t1] ![][gnomecar_t2]
 [gnomedog.blend][gnomedog_blend] by [Joric][joric]| Based on the reference image by [Polter][polter] ([source][gnomedog_ref]) modelling and texture mapping by [Joric][joric] | ![][gnomedog_i1] ![][gnomedog_i2] | ![][gnomedog_i1]
 [swiborg.blend][swiborg_blend] by [Joric][joric] | Based on the reference image and original texture by [Zudl][zudl] ([source][swiborg_ref]) modelling and texture mapping (default sphere and default spherical mapping) by [Joric][joric] | ![][swiborg_i1] | ![][swiborg_t1]
 [virtalyot.blend][virtalyot_blend] by [INQ][inq] | Virtalyot by [INQ][inq], made as a test task, shows some gnome-like potential. All original sources are lost, unfortunately. | ![][virtalyot_i1] |
@@ -56,6 +56,7 @@ Model | Sources | Reference Images | Textures
 [gnomecar_i1]: https://joric.github.io/gnome/src/Assets/models/gnomecar/textures/gnomecar_orig.jpg
 [gnomecar_t1]: https://joric.github.io/gnome/src/Assets/models/gnomecar/textures/GC_BODY.JPG 
 [gnomecar_t2]: https://joric.github.io/gnome/src/Assets/models/gnomecar/textures/GC_WHEEL.JPG
+[gnomecar_alt]: http://www.gamedev.ru/projects/forum/?id=8855&page=2#m16
 
 [gnomedog_blend]: https://joric.github.io/gnome/src/Assets/models/gnomedog/gnomedog.blend
 [gnomedog_ref]: http://www.gamedev.ru/art/forum/?id=5592&page=156#m2335
@@ -70,10 +71,6 @@ Model | Sources | Reference Images | Textures
 [virtalyot_blend]: https://joric.github.io/gnome/archive/virtalyot.zip
 [virtalyot_i1]: https://user-images.githubusercontent.com/852547/182543928-65e2099c-65eb-4243-b3bb-a7507b460f3f.jpg
 
-#### Gnome
-
-* Original (by Asci) https://gamedev.ru/art/forum/?id=5592
-
 #### Spaceship
 
 * Spaceship (by max_bi) https://gamedev.ru/art/forum/?id=144384
@@ -83,7 +80,6 @@ Model | Sources | Reference Images | Textures
 #### Car
 
 * Car (by Dart_Vader) http://www.gamedev.ru/projects/forum/?id=8855&page=2#m16
-* Upgraded car (to peek geometry) http://www.gamedev.ru/projects/forum/?id=8855&page=2#m16
 
 #### Monster
 
@@ -92,10 +88,6 @@ Model | Sources | Reference Images | Textures
 
 ![monster 253576](https://github.com/user-attachments/assets/6d0d7178-a1f6-4abc-a5ac-dfba1259fb7a)
 ![monster 253577](https://github.com/user-attachments/assets/92e14901-22a1-41f3-8ee2-61a4244e7819)
-
-#### Dog
-
-* Dog (by Polter) https://gamedev.ru/art/forum/?id=5592&page=155&m=39342#m2322
 
 ### GnomE game
 
