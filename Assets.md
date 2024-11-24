@@ -163,9 +163,7 @@ Maps were converted with with [io_scene_b3d](https://github.com/joric/io_scene_b
 ## Resources
 
 * Colin's bear https://www.youtube.com/watch?v=FiARsQSlzDc
-* https://www.reddit.com/r/gamedev/comments/ogw2us/ive_made_10_unique_animated_animals_you_can_use
-  License: CC0: Public domain, completely free to use in both personal and commercial projects (no credit required).
-* https://quaternius.com/index.html Same guy (Quaternus), tons of free models 
+* Tons of free models by Quaternus: https://quaternius.com/index.html (Licence CC0, completely free, no credit).
 * Also see tutorials here https://quaternius.com/tutorials.html
 
 [asci]: https://gamedev.ru/users/?id=11394
