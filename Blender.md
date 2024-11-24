@@ -50,14 +50,14 @@ Issues:
 
 #### Blender Settings
 
-* Remove the fucking cube, then file - defaults - save startup file.
+* Remove the cube, then file - defaults - save startup file.
 * Z-fighting in perspective view can be fixed by increasing (e.g. to 1m) Clip Start in view properties (N).
 * It's handy to bind W to walk mode (you need to unbind W in Settings - Keymap, then add W to Walk Navigation).
 * Clear the scene and save startup file after changing settings.
 
 #### Instancing
 
-The fuck I know. Looks like export plugin makes full copies. Use [paste_to_ue](https://github.com/joric/paste_to_ue) instead.
+Looks like export plugin makes full copies. Use [paste_to_ue](https://github.com/joric/paste_to_ue) instead.
 
 * Assign one material to multiple objects: select object with material LAST, F3 - Link materials
 
