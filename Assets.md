@@ -124,7 +124,9 @@ Virtalyot | Spaceship
 [virtalyot_i1]: https://user-images.githubusercontent.com/852547/182543928-65e2099c-65eb-4243-b3bb-a7507b460f3f.jpg
 [inq]: https://gamedev.ru/users/?id=6
 
-### GnomE game
+### Games
+
+#### GnomE
 
 * Forum topic: http://www.gamedev.ru/projects/forum/?id=93344
 * Download: https://drive.google.com/file/d/1DdxeyMoCZ0ikw3QHgVkmkZCi5FpWHOxP
