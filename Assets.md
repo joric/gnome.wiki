@@ -136,7 +136,7 @@ Written in Blitz BASIC.
 * Forum topic: http://www.gamedev.ru/projects/forum/?id=93344
 * Download: https://drive.google.com/file/d/1DdxeyMoCZ0ikw3QHgVkmkZCi5FpWHOxP
 
-Models and animations were converted with [FragMOTION](http://www.fragmosoft.com).
+Models were converted with with [io_scene_b3d](https://github.com/joric/io_scene_b3d). Animations converted with [FragMOTION](http://www.fragmosoft.com).
 
 * Default height: 5.45 units (5.45" = 166.116 cm)
 * Medved: default height: 1327 units (both in b3d and smd)
