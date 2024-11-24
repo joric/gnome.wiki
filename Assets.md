@@ -126,7 +126,10 @@ Virtalyot | Spaceship
 
 ### GnomE game
 
-Some maps and models were taken from the [GnomE](https://drive.google.com/file/d/1DdxeyMoCZ0ikw3QHgVkmkZCi5FpWHOxP/view?usp=sharing) game ([topic](http://www.gamedev.ru/projects/forum/?id=93344)) and converted with my [io_scene_b3d](https://github.com/joric/io_scene_b3d).
+* Forum topic: http://www.gamedev.ru/projects/forum/?id=93344
+* Download: https://drive.google.com/file/d/1DdxeyMoCZ0ikw3QHgVkmkZCi5FpWHOxP
+
+Maps were converted with [io_scene_b3d](https://github.com/joric/io_scene_b3d).
 
 #### GnomE Model
 
