@@ -20,7 +20,7 @@ Original 3D Canvas model ([source][gnome_asci_canvas_ref]) by [Asci][asci] ([sou
 [gnome_viv_ref]: http://www.gamedev.ru/art/forum/?id=5592&page=34#m507
 [gnome_dam0b_ref]: http://www.gamedev.ru/art/forum/?id=5592&page=35#m514
 
-Preview | Side | Grid | Texture1 | Texture2
+gnomeall.jpg | gnomeall2.jpg | gnomeallgird.jpg | gnomeall.JPG | yad.jpg
 ---|---|---|---|---
 ![][gnome_i1]|![][gnome_i2]|![][gnome_i3]|![][gnome_t1]|![][gnome_t2]
 
