@@ -3,7 +3,7 @@ I'm mostly responsible for the final model geometry, reference images (sometimes
 
 ### Gnome
 
-Original 3D Canvas model ([source][gnome_asci_canvas_ref]) by [Asci][asci] ([source][gnome_asci_model_ref]), initial texture mapping by [viv][viv] ([source][gnome_viv_ref]), first survived model with the geometry imported from the original model and custom texture mapping by [Dam0b][dam0b] ([source][gnome_dam0b_ref]), first 3ds Max rig by [irDis][irdis] ([source][irdis_ref]) note that the original texture was lost ([source][gnome_asci_lost_ref]) and the model was remapped using planar projection of the original front view screenshot.
+Original 3D Canvas model ([source][gnome_asci_canvas_ref]) by [Asci][asci] ([source][gnome_asci_model_ref]), initial texture mapping by [viv][viv] ([source][gnome_viv_ref]), first survived model with the geometry imported from the original model and custom texture mapping by [Dam0b][dam0b] ([source][gnome_dam0b_ref]), first 3ds Max rig by [irDis][irdis] ([source][irdis_ref]) note that the original texture was lost ([source][gnome_asci_lost_ref]) and the model was remapped using planar projection of the original front view screenshot. See the [[History]] article for the full timeline.
 
 * [gnome1.max][gnome_max] by [Dam0b][dam0b]
 * [gnomskintex.max][gnome_rig] by [irDis][irdis]
