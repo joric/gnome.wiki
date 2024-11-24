@@ -57,7 +57,7 @@ gnomeland.3_4.jpg | GLBRICKS.JPG | GLGROUND.JPG | GLWIND01.JPG | GLWIND02.JPG
 ### Car
 
 Based on the reference image by [Dart_Vader][dart_vader] ([source][gnomecar_thread]) modelling and texture mapping by [joric].
-There's also an alternative car image by the Dart_Vader [here][gnomecar_alt_thread], you can use it as reference.
+There's also an alternative car image by the Dart_Vader [here][gnomecar_alt_thread], you can use it as a reference.
 
 * [gnomecar.blend][gnomecar_blend] by [joric]
 
