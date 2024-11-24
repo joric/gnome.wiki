@@ -101,17 +101,6 @@ Sharnf8.jpg | swiborg.jpg
 [swiborg_i1]: https://joric.github.io/gnome/src/Assets/models/swiborg/textures/Sharnf8.jpg
 [swiborg_t1]: https://joric.github.io/gnome/src/Assets/models/swiborg/textures/swiborg.jpg
 
-### Yadozavr
-
-* Monster (aka Yadozavr, aka Horse, by some render.ru member, via Strannik1988): https://gamedev.ru/art/forum/?id=5592&page=336&m=973921#m5038
-* Taken from render.ru http://www.render.ru/forum/viewtopic.php?topic_id=110934 (404)
-* Reconstruction by [Joric]: [yadozavr.blend.zip](https://github.com/user-attachments/files/17893531/yadozavr.blend.zip)
-
-
-monster.253576.jpg | monster.253577.jpg
---|--
-![monster 253576](https://github.com/user-attachments/assets/6d0d7178-a1f6-4abc-a5ac-dfba1259fb7a) | ![monster 253577](https://github.com/user-attachments/assets/92e14901-22a1-41f3-8ee2-61a4244e7819)
-
 ### Virtalyot
 
 Virtalyot by [INQ][inq], made as a test task, shows some gnome-like potential. All original sources are lost, unfortunately. 
@@ -134,6 +123,18 @@ Virtalyot by [INQ][inq], made as a test task, shows some gnome-like potential. A
 [zudl]: https://gamedev.ru/users/?id=29656
 [irdis]: https://gamedev.ru/users/?id=31379
 [irdis_ref]: http://shtirlic.com/wiki/gnome
+
+### Yadozavr
+
+* Monster (aka Yadozavr, aka Horse, by some render.ru member, via Strannik1988): https://gamedev.ru/art/forum/?id=5592&page=336&m=973921#m5038
+* Taken from render.ru http://www.render.ru/forum/viewtopic.php?topic_id=110934 (404)
+* Reconstruction by [Joric]: [yadozavr.blend.zip](https://github.com/user-attachments/files/17893531/yadozavr.blend.zip)
+
+
+monster.253576.jpg | monster.253577.jpg
+--|--
+![monster 253576](https://github.com/user-attachments/assets/6d0d7178-a1f6-4abc-a5ac-dfba1259fb7a) | ![monster 253577](https://github.com/user-attachments/assets/92e14901-22a1-41f3-8ee2-61a4244e7819)
+
 
 ### Spaceship
 
