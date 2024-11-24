@@ -57,7 +57,7 @@ Issues:
 
 #### Instancing
 
-The fuck I know. Doesn't seem to work. Use [paste_to_ue](https://github.com/joric/paste_to_ue) instead.
+The fuck I know. Doesn't seem to work in Blender vs UE. Use [paste_to_ue](https://github.com/joric/paste_to_ue) instead.
 
 * Assign one material to multiple objects: select object with material LAST, F3 - Link materials
 
