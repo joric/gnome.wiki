@@ -141,8 +141,8 @@ Written in Blitz BASIC. Developed by H@NON, avel, Leray, Atomikc.
 Models and maps can be converted with [io_scene_b3d](https://github.com/joric/io_scene_b3d). Animations can be converted with [FragMOTION](http://www.fragmosoft.com).
 
 * Gnome is about 170-180 cm tall, blender animation is 5.45m, looks like it was pre-scaled on export.
-  if we multiply 545 by 0.3125 (GnomE map scale) we get 170.3 which is about right
-  Default height: 5.45 units (5.45" = 166.116 cm)
+  if we multiply 545 by 0.3125 (GnomE map scale) we get 170.3 which is about right.
+  Default height is 5.45 units (5.45" = 166.116 cm).
 * Medved: default height: 1327 units (both in b3d and smd)
 * Ded: default height 15.5 units
 * Snowman is about 15 meters tall as well
