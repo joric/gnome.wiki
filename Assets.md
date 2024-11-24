@@ -131,7 +131,7 @@ Virtalyot by [INQ][inq], made as a test task, shows some gnome-like potential. A
 ### Yadozavr
 
 * Monster (aka Yadozavr, aka Horse, by some render.ru member, via Strannik1988): https://gamedev.ru/art/forum/?id=5592&page=336&m=973921#m5038
-* Taken from render.ru http://www.render.ru/forum/viewtopic.php?topic_id=110934
+* Taken from render.ru http://www.render.ru/forum/viewtopic.php?topic_id=110934 (404)
 
 monster.253576.jpg | monster.253577.jpg
 --|--
