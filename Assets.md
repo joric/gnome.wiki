@@ -126,7 +126,7 @@ Virtalyot | Spaceship
 
 ### GnomE
 
-Game by [avel](https://gamedev.ru/users/?id=26869), released April 1st 2009.
+Game by [avel](https://gamedev.ru/users/?id=26869), released April 1st 2009. Includes modified Gnome model with animations and other models.
 
 * Forum topic: http://www.gamedev.ru/projects/forum/?id=93344
 * Download: https://drive.google.com/file/d/1DdxeyMoCZ0ikw3QHgVkmkZCi5FpWHOxP
