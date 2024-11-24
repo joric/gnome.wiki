@@ -124,7 +124,7 @@ Virtalyot | Spaceship
 [virtalyot_i1]: https://user-images.githubusercontent.com/852547/182543928-65e2099c-65eb-4243-b3bb-a7507b460f3f.jpg
 [inq]: https://gamedev.ru/users/?id=6
 
-#### GnomE
+### GnomE
 
 Game by [avel](https://gamedev.ru/users/?id=26869), released April 1st 2009.
 
