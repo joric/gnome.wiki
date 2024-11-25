@@ -1,67 +1,8 @@
 Current Blender is now 4.2 LTS (as of 2024-09-16). To add console on startup use "blender -con".
 
-### Plugins
+### Keyboard Shortcuts
 
-#### BlenderTools
-
-* Official send2ue plugin (up to Blender 3.6): https://github.com/EpicGamesExt/BlenderTools/releases/latest
-* Fork by JoshQuake (up to Blender 4.2 LTS): https://github.com/poly-hammer/BlenderTools (see [#737](https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160)).
-
-How to use:
-
-* Enable "Python" and "Scripting Utilities" plugins in Unreal, and restart https://youtu.be/apa9EXI2KZA?t=50
-* In Unreal Project Settings search and enable "Python Remote Execution". Now "Send To Unreal" will work with editor.
-* You can also untick Unreal Editor Settings, "Use Less CPU when in Background" so Unreal updates in background.
-* In Blender, go to Pipeline - Export - "Push Assets" (formerly "Send to Unreal"), objects appear in Unreal/untitled_category.
-* When exporting multiple animations, add all animations as NLA Tracks or you get only one animation in the final result.
-
-Plugin settings, Pipeline - Export - Settings Dialog:
-
-* Paths - /Game/ImportedAssets/AssetName (leave "Game" as is, it substitutes "ProjectName/Content" folder for RPC)
-* Export - Extensions - Automatically add affixes on export [x] Remove affixes after export [x] Combine assets [Child meshes]
-* Move all geometry under Export folder, unchild meshes you want to be individual
-* Press Ctrl + Shift + P to push assets
-
-Issues:
-
-* https://forums.unrealengine.com/t/skeleton-does-not-exist-in-the-project-blender-send-to-unreal-plugin-error/739412/2
-* If remote execution doesn't try setting Multicast Bind Address in Unreal to 0.0.0.0 and back to 127.0.0.1.
-* Different scale for skeletal meshes (armatures) and static meshes (see [#100](https://github.com/poly-hammer/BlenderTools/issues/100)).
-* Note the plugin fucks up numbered entities so remove all .001 from names. Or maybe do not use "remove affixes after export".
-  See issue here https://github.com/EpicGamesExt/BlenderTools/issues/665
-* When you combine assets you may want to move objects under a new parent preserving origins.
-  Use "clear parent and keep transformations" (Alt+P).
-* Looks like plugin doesn't understand shit about Multiply material nodes, so keep it simple in Blender. It also doesn't understand alpha.
-
-#### Paste To UE
-
-* https://github.com/joric/paste_to_ue My Blender add-on for mesh separation and copying objects to UE as blueprints
-* https://github.com/NazzarenoGiannelli/coordiknight A similar plugin that supports instancing (copies coordinates)
-
-### Misc
-
-#### Level Cleanup and Scale
-
-* Add "Empty", Ctlr+P parent to it (last clicked item is Parent), set scale, Alt+P unparent, F3 - Apply All Transforms.
-* Separating/centering objects: join meshes, set origin (N - Tool - Origin Only), separate - by material, Apply All Transforms.
-  Note it copies materials, needs reassigning and cleanup (e.g. using View as Blender File in outliner).
-
-#### Blender Settings
-
-* Remove the cube, then file - defaults - save startup file.
-* Z-fighting in perspective view can be fixed by increasing (e.g. to 1m) Clip Start in view properties (N).
-* It's handy to bind W to walk mode (you need to unbind W in Settings - Keymap, then add W to Walk Navigation).
-* Clear the scene and save startup file after changing settings.
-
-#### Instancing
-
-Looks like export plugin makes full copies. Use [paste_to_ue](https://github.com/joric/paste_to_ue) instead.
-
-* Assign one material to multiple objects: select object with material LAST, F3 - Link materials
-
-#### Keyboard Shortcuts
-
-##### Pie Menus
+#### Pie Menus
 
 * https://blender.stackexchange.com/questions/153195/what-are-the-shortcuts-for-the-pie-menus
 
@@ -143,3 +84,61 @@ Then switch from Object Mode to Weight Paint Mode and use Ctrl+LMB to select the
 
 * Crash on UNDO - try checking global undo in system, setting undo steps/memory limit.
 
+### Plugins
+
+#### BlenderTools
+
+* Official send2ue plugin (up to Blender 3.6): https://github.com/EpicGamesExt/BlenderTools/releases/latest
+* Fork by JoshQuake (up to Blender 4.2 LTS): https://github.com/poly-hammer/BlenderTools (see [#737](https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160)).
+
+How to use:
+
+* Enable "Python" and "Scripting Utilities" plugins in Unreal, and restart https://youtu.be/apa9EXI2KZA?t=50
+* In Unreal Project Settings search and enable "Python Remote Execution". Now "Send To Unreal" will work with editor.
+* You can also untick Unreal Editor Settings, "Use Less CPU when in Background" so Unreal updates in background.
+* In Blender, go to Pipeline - Export - "Push Assets" (formerly "Send to Unreal"), objects appear in Unreal/untitled_category.
+* When exporting multiple animations, add all animations as NLA Tracks or you get only one animation in the final result.
+
+Plugin settings, Pipeline - Export - Settings Dialog:
+
+* Paths - /Game/ImportedAssets/AssetName (leave "Game" as is, it substitutes "ProjectName/Content" folder for RPC)
+* Export - Extensions - Automatically add affixes on export [x] Remove affixes after export [x] Combine assets [Child meshes]
+* Move all geometry under Export folder, unchild meshes you want to be individual
+* Press Ctrl + Shift + P to push assets
+
+Issues:
+
+* https://forums.unrealengine.com/t/skeleton-does-not-exist-in-the-project-blender-send-to-unreal-plugin-error/739412/2
+* If remote execution doesn't try setting Multicast Bind Address in Unreal to 0.0.0.0 and back to 127.0.0.1.
+* Different scale for skeletal meshes (armatures) and static meshes (see [#100](https://github.com/poly-hammer/BlenderTools/issues/100)).
+* Note the plugin fucks up numbered entities so remove all .001 from names. Or maybe do not use "remove affixes after export".
+  See issue here https://github.com/EpicGamesExt/BlenderTools/issues/665
+* When you combine assets you may want to move objects under a new parent preserving origins.
+  Use "clear parent and keep transformations" (Alt+P).
+* Looks like plugin doesn't understand shit about Multiply material nodes, so keep it simple in Blender. It also doesn't understand alpha.
+
+#### Paste To UE
+
+* https://github.com/joric/paste_to_ue My Blender add-on for mesh separation and copying objects to UE as blueprints
+* https://github.com/NazzarenoGiannelli/coordiknight A similar plugin that supports instancing (copies coordinates)
+
+### Misc
+
+#### Level Cleanup and Scale
+
+* Add "Empty", Ctlr+P parent to it (last clicked item is Parent), set scale, Alt+P unparent, F3 - Apply All Transforms.
+* Separating/centering objects: join meshes, set origin (N - Tool - Origin Only), separate - by material, Apply All Transforms.
+  Note it copies materials, needs reassigning and cleanup (e.g. using View as Blender File in outliner).
+
+#### Blender Settings
+
+* Remove the cube, then file - defaults - save startup file.
+* Z-fighting in perspective view can be fixed by increasing (e.g. to 1m) Clip Start in view properties (N).
+* It's handy to bind W to walk mode (you need to unbind W in Settings - Keymap, then add W to Walk Navigation).
+* Clear the scene and save startup file after changing settings.
+
+#### Instancing
+
+Looks like export plugin makes full copies. Use [paste_to_ue](https://github.com/joric/paste_to_ue) instead.
+
+* Assign one material to multiple objects: select object with material LAST, F3 - Link materials
