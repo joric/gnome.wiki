@@ -44,7 +44,7 @@ Issues:
 
 * Add "Empty", Ctlr+P parent to it (last clicked item is Parent), set scale, Alt+P unparent, F3 - Apply All Transforms.
 * Separating/centering objects: join meshes, set origin (N - Tool - Origin Only), separate - by material, Apply All Transforms.
-  Note it copies materials, need to reassing, clean it up (e.g. using View as Blender File in outliner).
+  Note it copies materials, needs reassigning and cleanup (e.g. using View as Blender File in outliner).
 
 #### Blender Settings
 
