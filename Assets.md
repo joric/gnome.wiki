@@ -3,6 +3,16 @@ I'm responsible for the final model geometry, reference images (sometimes reused
 
 ## Forum
 
+[asci]: https://gamedev.ru/users/?id=11394
+[polter]: https://gamedev.ru/users/?id=22663
+[dart_vader]: https://gamedev.ru/users/?id=19207
+[joric]: https://github.com/joric
+[dam0b]: https://gamedev.ru/users/?id=18641
+[viv]: https://gamedev.ru/users/?id=2499
+[zudl]: https://gamedev.ru/users/?id=29656
+[irdis]: https://gamedev.ru/users/?id=31379
+[irdis_ref]: http://shtirlic.com/wiki/gnome
+
 ### Gnome
 
 Original 3D Canvas model ([source][gnome_asci_canvas_ref]) by [Asci][asci] ([source][gnome_asci_model_ref]), initial texture mapping by [viv][viv] ([source][gnome_viv_ref]), first survived model with the geometry imported from the original model and custom texture mapping by [Dam0b][dam0b] ([source][gnome_dam0b_ref]), first 3ds Max rig by [irDis][irdis] ([source][irdis_ref]) note that the original texture was lost ([source][gnome_asci_lost_ref]) and the model was remapped using planar projection of the original front view screenshot. See the [[History]] article for the full timeline.
@@ -30,8 +40,6 @@ gnomeall.jpg | gnomeall2.jpg | gnomeallgird.jpg | gnomeall.JPG | yad.jpg
 [gnome_i3]: https://joric.github.io/gnome/src/Assets/models/gnome/textures/gnomeallgird.jpg
 [gnome_t1]: https://joric.github.io/gnome/src/Assets/models/gnome/gnomeall.JPG
 [gnome_t2]: https://joric.github.io/gnome/src/Assets/models/gnome/textures/yad.jpg
-
-Also see [Ahu Ko Te Riku, the only complete moai on Easter Island](https://imaginarapanui.com/en/ahu-ko-te-riku-the-only-complete-moai-on-easter-island/)
 
 ### Castle
 
@@ -147,20 +155,11 @@ Models and maps can be converted with [io_scene_b3d](https://github.com/joric/io
 * Ded: default height 15.5 units
 * Snowman is about 15 meters tall as well
 
-## Resources
+## References
 
+* [Ahu Ko Te Riku, the only complete moai on Easter Island](https://imaginarapanui.com/en/ahu-ko-te-riku-the-only-complete-moai-on-easter-island/)
 * Colin's bear https://www.youtube.com/watch?v=FiARsQSlzDc
 * Tons of free models by Quaternus: https://quaternius.com/index.html (Licence CC0, completely free, no credit).
 * Also see modelling tutorials here https://quaternius.com/tutorials.html
 
 Also see [[Blender]], [[Unreal Engine]].
-
-[asci]: https://gamedev.ru/users/?id=11394
-[polter]: https://gamedev.ru/users/?id=22663
-[dart_vader]: https://gamedev.ru/users/?id=19207
-[joric]: https://github.com/joric
-[dam0b]: https://gamedev.ru/users/?id=18641
-[viv]: https://gamedev.ru/users/?id=2499
-[zudl]: https://gamedev.ru/users/?id=29656
-[irdis]: https://gamedev.ru/users/?id=31379
-[irdis_ref]: http://shtirlic.com/wiki/gnome
