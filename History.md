@@ -1,7 +1,7 @@
 ## Оригинальная модель
 
-* Гном был создан [@asci](https://github.com/asci) 31 октября 2004 года: https://gamedev.ru/art/forum/?id=5592#m0
-* Гном был cмоделирован в 3d Canvas: https://gamedev.ru/art/forum/?id=5592&page=3#m31
+* Оригинальный Гном был создан [@asci](https://github.com/asci) 31 октября 2004 года: https://gamedev.ru/art/forum/?id=5592#m0
+* Гном был изначально cмоделирован в 3d Canvas: https://gamedev.ru/art/forum/?id=5592&page=3#m31
 * Модель Asci выложена на форум: https://gamedev.ru/art/forum/?id=5592&page=34#m502
 * Модель Asci утеряна: https://gamedev.ru/art/forum/?id=5592&page=34#m498
 * Оригинальная текстура утеряна: https://gamedev.ru/art/forum/?id=5592&page=35#m512
