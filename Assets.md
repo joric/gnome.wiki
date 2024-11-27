@@ -19,7 +19,6 @@ Original 3D Canvas model ([source][gnome_asci_canvas_ref]) by [Asci][asci] ([sou
 
 * [gnome1.max][gnome_max] by [Dam0b][dam0b]
 * [gnomskintex.max][gnome_rig] by [irDis][irdis]
-* [gnome.blend][gnome_blend] by [joric]
 
 [gnome_thread]: http://www.gamedev.ru/art/forum/?id=5592
 [gnome_max]: https://joric.github.io/gnome/archive/gnome_max.zip
