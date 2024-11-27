@@ -13,7 +13,6 @@ key | function
 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd>|Snapping (Increment/Vertex/Edge/Face)
 <kbd>Shift</kbd> + <kbd>S</kbd>|Snap (Cursor/Grid/Selected/Active/Origin)
 <kbd>Z</kbd>|Shading (Wireframe/Solid/Render)
-<kbd>Shift</kbd> + <kbd>S</kbd>|Snap (Cursor/Grid/Origin)
 <kbd>.</kbd>|Pivot point (Median/Cursor)
 <kbd>,</kbd>|Transform orientation (Global/Gimbal)
 <kbd>`</kbd>|Viewport align menu
