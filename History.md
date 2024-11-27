@@ -28,7 +28,7 @@
 #### IrDis
 
 - Rigged based on Dam0b: http://www.gamedev.ru/art/forum/?id=5592&page=516#m7736
-- Mentioned here: https://web.archive.org/web/20090107013542/http://shtirlic.com/wiki/gnome(https://web.archive.org/web/20090107013542/http://shtirlic.com/wiki/gnome)
+- Mentioned here: https://web.archive.org/web/20090107013542/http://shtirlic.com/wiki/gnome
 - Stored here (gnomskintex.max): https://joric.github.io/gnome/archive/gnom.zip
 
 #### Other Models
