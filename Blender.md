@@ -2,16 +2,18 @@ Current Blender is now 4.2 LTS (as of 2024-09-16). To add console on startup use
 
 ### Keyboard Shortcuts
 
-#### Pie Menus
+#### Menus
 
-* https://blender.stackexchange.com/questions/153195/what-are-the-shortcuts-for-the-pie-menus
+* See https://blender.stackexchange.com/questions/153195/what-are-the-shortcuts-for-the-pie-menus
 
 key | function
 --- | ---
+<kbd>Ctrl</kbd> + <kbd>Tab</kbd>|Mode (Vertex Paint/Texture Paint/Edit Mode/Object Mode/Sculpt Mode)
+<kbd>Shift</kbd>+<kbd>O</kbd>|Proportional Editing Falloff
+<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd>|Snapping (Increment/Vertex/Edge/Face)
+<kbd>Shift</kbd> + <kbd>S</kbd>|Snap (Cursor/Grid/Selected/Active/Origin)
 <kbd>Z</kbd>|Shading (Wireframe/Solid/Render)
 <kbd>Shift</kbd>+<kbd>S</kbd>|Snap (Cursor/Grid/Origin)
-<kbd>Ctrl</kbd>+<kbd>Tab</kbd>|Weight Paint mode
-<kbd>Shift</kbd>+<kbd>O</kbd>|Proportional Editing Falloff: 
 <kbd>.</kbd>|Pivot point (Median/Cursor)
 <kbd>,</kbd>|Transform orientation (Global/Gimbal)
 <kbd>`</kbd>|Viewport align menu
