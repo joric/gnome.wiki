@@ -1,3 +1,3 @@
-Welcome to the gnome wiki! See [[History]] article for the timeline.
+Welcome to the gnome wiki!
 
-* Articles in reading order: [[Assets]], [[Blender]], [[Unreal Engine]].
+* Articles in reading order: [[History]], [[Assets]], [[Blender]], [[Unreal Engine]].
