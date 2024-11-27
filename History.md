@@ -1,38 +1,32 @@
-## Оригинальная модель
+### Translation: Original Model and Restorations of the Gnome
 
-* Оригинальный Гном был создан [@asci](https://github.com/asci) 31 октября 2004 года: https://gamedev.ru/art/forum/?id=5592#m0
-* Гном был изначально cмоделирован в 3d Canvas: https://gamedev.ru/art/forum/?id=5592&page=3#m31
-* Модель Asci выложена на форум: https://gamedev.ru/art/forum/?id=5592&page=34#m502
-* Модель Asci утеряна: https://gamedev.ru/art/forum/?id=5592&page=34#m498
-* Оригинальная текстура утеряна: https://gamedev.ru/art/forum/?id=5592&page=35#m512
-* Для "места, где Он живёт" использовались [S019_c.jpg](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/S019_c.jpg) и [Dirtg02c.jpg](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/Dirtg02c.jpg) из bodypaint3d
+#### Original Model:
+- The original Gnome was created by [[@asci](https://github.com/asci)](https://github.com/asci) on October 31, 2004: [[Link](https://gamedev.ru/art/forum/?id=5592#m0)](https://gamedev.ru/art/forum/?id=5592#m0)
+- Initially modeled in 3D Canvas: [[Link](https://gamedev.ru/art/forum/?id=5592&page=3#m31)](https://gamedev.ru/art/forum/?id=5592&page=3#m31)
+- Asci’s model was posted on the forum: [[Link](https://gamedev.ru/art/forum/?id=5592&page=34#m502)](https://gamedev.ru/art/forum/?id=5592&page=34#m502)
+- Asci’s model is lost: [[Link](https://gamedev.ru/art/forum/?id=5592&page=34#m498)](https://gamedev.ru/art/forum/?id=5592&page=34#m498)
+- The original texture is also lost: [[Link](https://gamedev.ru/art/forum/?id=5592&page=35#m512)](https://gamedev.ru/art/forum/?id=5592&page=35#m512)
+- The textures used for "where the Gnome lives" are [[S019_c.jpg](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/S019_c.jpg)](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/S019_c.jpg) and [[Dirtg02c.jpg](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/Dirtg02c.jpg)](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/Dirtg02c.jpg) from Bodypaint3D.
 
-## Реставрации:
+#### Restorations:
+**Viv:**
+- Viv’s first restoration is lost: [[Link](https://gamedev.ru/art/forum/?id=5592&page=35#m510)](https://gamedev.ru/art/forum/?id=5592&page=35#m510)
+- The geometry was based on Asci’s original forum-posted model.
 
-### viv
+**Dam0b:**
+- Dam0b’s model (June 15, 2005): [[Link](https://gamedev.ru/art/forum/?id=5592&page=35#m517)](https://gamedev.ru/art/forum/?id=5592&page=35#m517)
+- Geometry sourced from Asci: [[Link](https://gamedev.ru/art/forum/?id=5592&page=35#m514)](https://gamedev.ru/art/forum/?id=5592&page=35#m514)
+- Matches Dam0b's screenshot: [[Image](https://gamedev.ru/files/images/primerniy_gnom.jpg)](https://gamedev.ru/files/images/primerniy_gnom.jpg)
+- Saved here (gnome1.max): [[Download](https://joric.github.io/gnome/archive/gnome_max.zip)](https://joric.github.io/gnome/archive/gnome_max.zip)
+- Issues: Inside-out geometry, multilayered, contains duplicate vertices.
+- Fixes: Use Reset XForm and Flip Normals in 3ds Max; save as .3ds/.obj (quads and sharp edges may be lost).
+- Import to Blender: Attach bottle, use Remove Doubles.
+- Orientation: Facing right; arm span 17.4 cm, height 13.8 cm.
 
-* Первая реставрация от viv утеряна: https://gamedev.ru/art/forum/?id=5592&page=35#m510
-* Геометрия взята от оригинальной модели Asci, выложенной на форуме.
+**IrDis:**
+- Rigged based on Dam0b: [[Link](http://www.gamedev.ru/art/forum/?id=5592&page=516#m7736)](http://www.gamedev.ru/art/forum/?id=5592&page=516#m7736)
+- Mentioned here: [[Archive](https://web.archive.org/web/20090107013542/http://shtirlic.com/wiki/gnome)](https://web.archive.org/web/20090107013542/http://shtirlic.com/wiki/gnome)
+- Stored here (gnomskintex.max): [[Download](https://joric.github.io/gnome/archive/gnom.zip)](https://joric.github.io/gnome/archive/gnom.zip)
 
-### Dam0b
-
-* Модель от Dam0b (15 июня 2005): https://gamedev.ru/art/forum/?id=5592&page=35#m517
-* Геометрия взята от Ascii: https://gamedev.ru/art/forum/?id=5592&page=35#m514
-* Совпадает со скриншотом от Dam0b: https://gamedev.ru/files/images/primerniy_gnom.jpg
-* Сохранена тут (модель gnome1.max): https://joric.github.io/gnome/archive/gnome_max.zip
-* Гном в этой модели вывернут наизнанку, многослойный и содержит дубликаты вершин
-* Для экспорта из 3ds Max достаточно сделать Reset XForm и Flip Normals
-* Была сохранена в .3ds и .obj но в них убиты квады и Sharp Edges
-* После импорта в Blender достаточно привязать бутылку и сделать Remove Doubles
-* Гном в этой модели повёрнут лицом направо, размах рук Гнома - 17.4 см, рост - 13.8 см.
-
-
-### IrDis
-
-* Риг на основе Dam0b: http://www.gamedev.ru/art/forum/?id=5592&page=516#m7736
-* Упоминание: https://web.archive.org/web/20090107013542/http://shtirlic.com/wiki/gnome
-* Сохранена тут (модель gnomskintex.maх): https://joric.github.io/gnome/archive/gnom.zip
-
-## Другие модели
-
-См. https://github.com/joric/gnome/wiki
+#### Other Models:
+More details: [[Wiki](https://github.com/joric/gnome/wiki)](https://github.com/joric/gnome/wiki)
