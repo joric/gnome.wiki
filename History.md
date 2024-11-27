@@ -1,12 +1,12 @@
 ### Translation: Original Model and Restorations of the Gnome
 
 #### Original Model:
-- The original Gnome was created by [[@asci](https://github.com/asci)](https://github.com/asci) on October 31, 2004: [[Link](https://gamedev.ru/art/forum/?id=5592#m0)](https://gamedev.ru/art/forum/?id=5592#m0)
-- Initially modeled in 3D Canvas: [[Link](https://gamedev.ru/art/forum/?id=5592&page=3#m31)](https://gamedev.ru/art/forum/?id=5592&page=3#m31)
-- Asci’s model was posted on the forum: [[Link](https://gamedev.ru/art/forum/?id=5592&page=34#m502)](https://gamedev.ru/art/forum/?id=5592&page=34#m502)
-- Asci’s model is lost: [[Link](https://gamedev.ru/art/forum/?id=5592&page=34#m498)](https://gamedev.ru/art/forum/?id=5592&page=34#m498)
-- The original texture is also lost: [[Link](https://gamedev.ru/art/forum/?id=5592&page=35#m512)](https://gamedev.ru/art/forum/?id=5592&page=35#m512)
-- The textures used for "where the Gnome lives" are [[S019_c.jpg](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/S019_c.jpg)](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/S019_c.jpg) and [[Dirtg02c.jpg](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/Dirtg02c.jpg)](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/Dirtg02c.jpg) from Bodypaint3D.
+- The original Gnome was created by [@asci](https://github.com/asci)](https://github.com/asci) on October 31, 2004: [Link](https://gamedev.ru/art/forum/?id=5592#m0)](https://gamedev.ru/art/forum/?id=5592#m0)
+- Initially modeled in 3D Canvas: [Link](https://gamedev.ru/art/forum/?id=5592&page=3#m31)](https://gamedev.ru/art/forum/?id=5592&page=3#m31)
+- Asci’s model was posted on the forum: [Link](https://gamedev.ru/art/forum/?id=5592&page=34#m502)](https://gamedev.ru/art/forum/?id=5592&page=34#m502)
+- Asci’s model is lost: [Link](https://gamedev.ru/art/forum/?id=5592&page=34#m498)](https://gamedev.ru/art/forum/?id=5592&page=34#m498)
+- The original texture is also lost: [Link](https://gamedev.ru/art/forum/?id=5592&page=35#m512)](https://gamedev.ru/art/forum/?id=5592&page=35#m512)
+- The textures used for "where the Gnome lives" are [[S019_c.jpg](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/S019_c.jpg)](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/S019_c.jpg) and [Dirtg02c.jpg](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/Dirtg02c.jpg)](https://joric.github.io/gnome/src/Assets/models/gnomeland/textures/Dirtg02c.jpg) from Bodypaint3D.
 
 #### Restorations:
 **Viv:**
