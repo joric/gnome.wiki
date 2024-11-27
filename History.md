@@ -33,4 +33,4 @@
 
 #### Other Models
 
-More details: https://github.com/joric/gnome/wiki
+See [[Assets]].
