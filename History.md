@@ -11,7 +11,7 @@
 
 ### viv
 
-* Первая реставрация от viv: https://gamedev.ru/art/forum/?id=5592&page=35#m510
+* Первая реставрация от viv утеряна: https://gamedev.ru/art/forum/?id=5592&page=35#m510
 * Геометрия взята от оригинальной модели Asci, выложенной на форуме.
 
 ### Dam0b
