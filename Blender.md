@@ -118,6 +118,8 @@ Issues:
   Use "clear parent and keep transformations" (Alt+P).
 * Looks like plugin doesn't understand shit about Multiply material nodes, so keep it simple in Blender. It also doesn't understand alpha.
 
+Looks like 5.5 breaks import because of "Interchange Framework plugin". Try disabling it. See [#100](https://github.com/poly-hammer/BlenderTools/issues/100).
+
 #### Paste To UE
 
 * https://github.com/joric/paste_to_ue My Blender add-on for mesh separation and copying objects to UE as blueprints
