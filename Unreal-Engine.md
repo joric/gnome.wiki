@@ -331,7 +331,7 @@ Misc:
 * Do not use 3D Pool (for performance reasons), use Grid 2D SW Particle Collisions
 * Set "collider" tags on Actor, make sure main character collision is set to "Overlap All Dynamic".
 
-#### Effects
+Effects:
 
 * https://docs.google.com/spreadsheets/d/1Y-iDNmOViuthqm-OWEpIl0nGxco0RPUq sounds (from ep. 20)
 * https://youtu.be/iI0FW8yJBKU RPG ep. 20 - footstep sounds vs water (shallow/medium/deep)
