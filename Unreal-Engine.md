@@ -307,7 +307,7 @@ and place that in the level instead of post process volume.
 * https://youtu.be/9JSWSFU-7XQ?t=195 enabling foam in UE 5.5
 * https://youtu.be/4q8mQOn3YSw waves (TODO)
 
-#### Foam
+Foam:
 
 * Locate and local copy Water Material Ocean, Water Material. Set ocean parent to local water material.
 * Water Material - Beach Foam > "Disabling due..." > Transition phase(1&2); Output Foam Scattering > "Multiply".
@@ -315,7 +315,7 @@ and place that in the level instead of post process volume.
 * Depth for DF Foam: 12.5 (closer), Foam Dpeth Min: 1000 (intensity)
 * Foam Scatter Bias: 0.2, Heigth bias: -1 (0.0 paints waves)
 
-#### Misc
+Misc:
 
 * Show engine content (gear context menu)
 * Add Water Collison Profile - in the error log click "add ini" (fixes postprocess volume)
