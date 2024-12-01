@@ -338,6 +338,10 @@ Effects:
 * https://www.fab.com/listings/49dc53b7-0a5f-4905-8951-e42aaf1135e4 Footsteps VFX Pack (free) for ep. 21
 * https://youtu.be/dMGJv23ezrc RPG ep. 21 - water splash particles
 
+### Sounds
+
+* Footsteps: https://youtu.be/3BU8nn79xGo
+
 ### References
 
 * Tips and tricks: https://www.reddit.com/r/unrealengine/comments/tszv3e/could_you_guys_share_some_tips_and_tricks_you/
