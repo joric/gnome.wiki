@@ -121,7 +121,7 @@ Ali Elzoheiry tutorials:
 
 https://youtu.be/U9WionHmfCM
 
-### Adding sprint and sprint animation
+### Adding sprint
 
 * See tutorial: https://youtu.be/f-NEj00qprs
 * For proper run animation you just need to adjust animation blend blueprint (set axis length to max speed).
