@@ -326,6 +326,8 @@ Misc:
 
 ### Niagara Water
 
+Niagara water is an alternative to Water Plugin, but much slower. Use with care.
+
 * Niagara Ocean https://dev.epicgames.com/community/learning/tutorials/qM1o/unreal-engine-ocean-simulation
 * https://youtu.be/5aROMA2KQPc Unreal Engine 5 Niagara Fluids 2D Interactive Water
 * Do not use 3D Pool (for performance reasons), use Grid 2D SW Particle Collisions
