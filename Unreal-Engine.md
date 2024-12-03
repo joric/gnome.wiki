@@ -309,8 +309,9 @@ and place that in the level instead of post process volume.
 
 Foam:
 
-* Locate and local copy Water Material Ocean, Water Material. Set ocean parent to local water material. Enable Caustics.
-* Enable foam: Water Material - Beach Foam > "Disabling due..." > Transition phase(1&2); Output Foam Scattering > "Multiply".
+* Locate and local copy Water Material Ocean, Water Material. Set ocean parent to local water material.
+* Water Material - Beach Foam > "Disabling due..." > Transition phase(1&2); Output Foam Scattering > "Multiply".
+* Enable Caustics, enable Foam.
 * Foam Scattering Mip: 2.0 (noise texture), Depth for DF Foam: 12.5 (closer), Foam Dpeth (sic!) Min: 1000 (intensity)
 * Optional: Foam Scatter Bias: 0.2, Heigth bias: -1 (0.0 paints waves)
 
