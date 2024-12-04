@@ -225,6 +225,8 @@ add("/Game/Items/BP_Coin",(23.29,76.29,-32.83))
 add("/Game/Items/BP_Coin",(23.29,77.27,-32.57))
 ```
 
+Also see https://github.com/joric/paste_to_ue
+
 ### Game UI
 
 * Esc is owned by PIE (works in standalone). Redefine in Editor settings - play world - stop simulation.
