@@ -149,6 +149,7 @@ https://youtu.be/U9WionHmfCM
 * In mesh coliders, check GenerateOverlapEvents in level view (not in the asset view)
 * Detect falling OOB https://forums.unrealengine.com/t/default-player-out-of-bounds-behavior-cant-find-information-on-this/847389/2
   disable Enable World Bounds Check in world settings
+* You can also check if player was destroyed in Tick event and reload the level
 
 ### Ladders
 
