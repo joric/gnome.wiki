@@ -145,3 +145,7 @@ Looks like 5.5 breaks import because of the "Interchange Framework" plugin. Try 
 Looks like export plugin makes full copies. Use [paste_to_ue](https://github.com/joric/paste_to_ue) instead.
 
 * Assign one material to multiple objects: select object with material LAST, F3 - Link materials
+
+## References
+
+* Modelling tutorial https://youtu.be/TGbqMb7ic38 (Blender + Painter Scale Creature)
