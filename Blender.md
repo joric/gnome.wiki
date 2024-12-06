@@ -148,4 +148,5 @@ Looks like export plugin makes full copies. Use [paste_to_ue](https://github.com
 
 ## References
 
+* https://github.com/Microsoft/TRELLIS Image to 3D Asset
 * https://youtu.be/TGbqMb7ic38 Modelling tutorial (Blender + Painter Scale Creature)
