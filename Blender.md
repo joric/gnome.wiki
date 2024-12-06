@@ -148,4 +148,4 @@ Looks like export plugin makes full copies. Use [paste_to_ue](https://github.com
 
 ## References
 
-* Modelling tutorial https://youtu.be/TGbqMb7ic38 (Blender + Painter Scale Creature)
+* https://youtu.be/TGbqMb7ic38 Modelling tutorial (Blender + Painter Scale Creature)
