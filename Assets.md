@@ -113,7 +113,7 @@ Sharnf8.jpg | swiborg.jpg
 
 * Monster (aka Yadozavr, aka Horse, by some render.ru member, via Strannik1988): https://gamedev.ru/art/forum/?id=5592&page=336&m=973921#m5038
 * Taken from render.ru http://www.render.ru/forum/viewtopic.php?topic_id=110934 (404, not in the Internet Archive either).
-* My reconstruction: [yadozavr.blend.zip](https://github.com/user-attachments/files/17893531/yadozavr.blend.zip)
+* [yadozavr.blend.zip](https://github.com/user-attachments/files/17893531/yadozavr.blend.zip) by [joric]
 
 253576.jpg | 253577.jpg
 --|--
@@ -122,7 +122,8 @@ Sharnf8.jpg | swiborg.jpg
 ### Misc
 
 * Virtalyot [virtalyot.blend][virtalyot_blend], original model by [INQ][inq] shows some gnome-like potential. 
-* Spaceship (by max_bi) https://gamedev.ru/art/forum/?id=144384. My reconstruction: [spaceship.blend.zip](https://github.com/user-attachments/files/17893526/spaceship.blend.zip)
+* Spaceship (by max_bi) https://gamedev.ru/art/forum/?id=144384.
+* [spaceship.blend.zip](https://github.com/user-attachments/files/17893526/spaceship.blend.zip) by [joric]
 
 Virtalyot | Spaceship
 ---|---
