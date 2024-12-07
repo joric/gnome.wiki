@@ -155,7 +155,7 @@ Models and maps can be converted with [io_scene_b3d](https://github.com/joric/io
 
 ## References
 
-* [Ahu Ko Te Riku, the only complete moai on Easter Island](https://imaginarapanui.com/en/ahu-ko-te-riku-the-only-complete-moai-on-easter-island/)
+* The only moai with eyes on Easter Island [Ahu Ko Te Riku](https://imaginarapanui.com/en/ahu-ko-te-riku-the-only-complete-moai-on-easter-island/)
 * Colin's bear https://www.youtube.com/watch?v=FiARsQSlzDc
 * Tons of free models by Quaternus: https://quaternius.com/index.html (Licence CC0, completely free, no credit).
 * Also see modelling tutorials here https://quaternius.com/tutorials.html
