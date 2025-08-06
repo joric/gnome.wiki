@@ -353,7 +353,7 @@ Effects:
 
 ### VR
 
-The target is Android (OpenXR) for Quest 2. Needs Android Studio and all. 
+Used VRTemplate from library and add your resources to it. The target is Android (OpenXR) for Quest 2. Needs Android Studio and all. 
 
 * Project Settings - Package Game Data inside APK? - enable
 
