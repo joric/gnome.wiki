@@ -357,7 +357,7 @@ Used VRTemplate from library and add your resources to it. The target is Android
 
 * Project Settings - Package Game Data inside APK? - enable
 
-Cannot disable AFS (Android File Server) apk generation, just leave it unused, you only need 1 apk.
+Cannot disable AFS (Android File Server) apk generation, just leave it as is, install scripts ignore it.
 
 ### References
 
