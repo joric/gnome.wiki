@@ -351,6 +351,14 @@ Effects:
 
 * Quest system by Ryan Laley: https://www.youtube.com/watch?v=_SlvjzniqyU
 
+### VR
+
+The target is Android (OpenXR) for Quest 2. Needs Android Studio and all. 
+
+* Project Settings - Package Game Data inside APK? - enable
+
+Cannot disable AFS (Android File Server) apk generation, just leave it unused, you only need 1 apk.
+
 ### References
 
 * Tips and tricks: https://www.reddit.com/r/unrealengine/comments/tszv3e/could_you_guys_share_some_tips_and_tricks_you/
