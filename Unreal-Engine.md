@@ -1,11 +1,3 @@
-### Themes
-
-* https://www.reddit.com/r/unrealengine/comments/ulswzw/is_there_no_way_to_load_a_theme_in_ue5
-* Light UE5: https://pastebin.com/QssTrV1e
-* Copy the themes to the themes folder at UE_5.4\Engine\Content\Slate\Themes
-* Go to Edit - Editor Preferences - Active Theme, change the theme
-* (Optional) change application scale on the same page (e.g. set it to 1.1)
-
 ### Version control
 
 .gitattributes:
@@ -359,11 +351,17 @@ Used VRTemplate from library and add your resources to it. The target is Android
 
 Cannot disable AFS (Android File Server) apk generation, just leave it as is, install scripts ignore it.
 
+### Themes
+
+* https://www.reddit.com/r/unrealengine/comments/ulswzw/is_there_no_way_to_load_a_theme_in_ue5
+* Light UE5: https://pastebin.com/QssTrV1e
+* Copy the themes to the themes folder at UE_5.4\Engine\Content\Slate\Themes
+* Go to Edit - Editor Preferences - Active Theme, change the theme
+* (Optional) change application scale on the same page (e.g. set it to 1.1)
+
 ### References
 
 * Tips: https://www.reddit.com/r/unrealengine/comments/tszv3e/could_you_guys_share_some_tips_and_tricks_you/
 * Tips: https://www.cbgamedev.com/blog/50-quick-tips-and-tricks-for-unreal-engine-how-many-do-you-know
 * Style Guide: https://github.com/Allar/ue5-style-guide
-
-
 
