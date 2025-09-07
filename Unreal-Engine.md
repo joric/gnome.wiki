@@ -361,8 +361,8 @@ Cannot disable AFS (Android File Server) apk generation, just leave it as is, in
 
 ### References
 
-* Tips and tricks: https://www.reddit.com/r/unrealengine/comments/tszv3e/could_you_guys_share_some_tips_and_tricks_you/
-* Tips and tricks: https://www.cbgamedev.com/blog/50-quick-tips-and-tricks-for-unreal-engine-how-many-do-you-know
+* Tips: https://www.reddit.com/r/unrealengine/comments/tszv3e/could_you_guys_share_some_tips_and_tricks_you/
+* Tips: https://www.cbgamedev.com/blog/50-quick-tips-and-tricks-for-unreal-engine-how-many-do-you-know
 * Style Guide: https://github.com/Allar/ue5-style-guide
 
 
