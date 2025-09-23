@@ -6,6 +6,8 @@ This section is about Interfacing with Unreal Engine.
 
 #### BlenderTools
 
+Currently very broken and nobody fixes them. See https://github.com/poly-hammer/BlenderTools/issues/100
+
 * Official send2ue plugin (up to Blender 3.6): https://github.com/EpicGamesExt/BlenderTools/releases/latest
 * Fork by JoshQuake (up to Blender 4.2 LTS): https://github.com/poly-hammer/BlenderTools (see [#737](https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160)).
 
