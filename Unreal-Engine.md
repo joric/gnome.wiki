@@ -1,3 +1,5 @@
+Read about Blender-UE pipeline in the [[Blender]] article.
+
 ### Version control
 
 .gitattributes:
