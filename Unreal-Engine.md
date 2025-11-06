@@ -6,7 +6,7 @@ Read about Blender-UE pipeline in the [[Blender]] article.
 * Light UE5: https://pastebin.com/QssTrV1e
 * Copy the themes to the themes folder at UE_5.4\Engine\Content\Slate\Themes
 * Go to Edit - Editor Preferences - Active Theme, change the theme
-* (Optional) change application scale on the same page (e.g. set it to 1.20)
+* (Optional) change application scale on the same page (e.g. set it to 1.25)
 
 ### Version control
 
