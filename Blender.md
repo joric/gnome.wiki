@@ -15,7 +15,7 @@ Currently very broken and nobody fixes them. See https://github.com/poly-hammer/
 
 See https://poly-hammer.github.io/BlenderTools/send2ue/introduction/quickstart/
 
-TL;DR: Use download link from page above, download zip, open Add-Ons in Blender, install from disk, add this to `DefaultEngine.ini`:
+TL;DR: Use download link from page above, download zip, open Add-Ons in Blender, install from disk, edit `DefaultEngine.ini`:
 
 ```ini
 [ConsoleVariables]
