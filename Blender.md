@@ -35,9 +35,12 @@ How to use:
 Plugin settings, Pipeline - Export - Settings Dialog:
 
 * Paths - /Game/ImportedAssets/AssetName (leave "Game" as is, it substitutes "ProjectName/Content" folder for RPC)
-* Export - Extensions - Automatically add affixes on export [x] Remove affixes after export [x] Combine assets [Child meshes] (OPTIONAL)
 * Move all geometry under Export folder, unchild meshes you want to be individual
 * Press Ctrl + Shift + P to push assets
+
+Optionally (if you don't rename meshes):
+
+* Export - Extensions - Automatically add affixes on export [x] Remove affixes after export [x] Combine assets [Child meshes]
 
 Issues:
 
