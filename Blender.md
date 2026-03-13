@@ -11,6 +11,19 @@ Currently very broken and nobody fixes them. See https://github.com/poly-hammer/
 * Official send2ue plugin (up to Blender 3.6): https://github.com/EpicGamesExt/BlenderTools/releases/latest
 * Fork by JoshQuake (up to Blender 4.2 LTS): https://github.com/poly-hammer/BlenderTools (see [#737](https://github.com/EpicGamesExt/BlenderTools/issues/737#issuecomment-2167077160)).
 
+##### Installing Blender Tools
+
+See https://poly-hammer.github.io/BlenderTools/send2ue/introduction/quickstart/
+
+TL;DR: Use download link from page above, download zip, open Add-Ons in Blender, install from disk, add this to `DefaultEngine.ini`:
+
+```ini
+[ConsoleVariables]
+Interchange.FeatureFlags.Import.FBX=False
+```
+
+That's about it.
+
 How to use:
 
 * Enable "Python" and "Scripting Utilities" plugins in Unreal, and restart https://youtu.be/apa9EXI2KZA?t=50
@@ -22,7 +35,7 @@ How to use:
 Plugin settings, Pipeline - Export - Settings Dialog:
 
 * Paths - /Game/ImportedAssets/AssetName (leave "Game" as is, it substitutes "ProjectName/Content" folder for RPC)
-* Export - Extensions - Automatically add affixes on export [x] Remove affixes after export [x] Combine assets [Child meshes]
+* Export - Extensions - Automatically add affixes on export [x] Remove affixes after export [x] Combine assets [Child meshes] (OPTIONAL)
 * Move all geometry under Export folder, unchild meshes you want to be individual
 * Press Ctrl + Shift + P to push assets
 
